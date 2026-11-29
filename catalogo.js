@@ -2,12 +2,17 @@
 
 const porPagina = 30;
 const moeda = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
-const camposBusca = ['titulo', 'autores', 'editora', 'codigo'];
+const camposBusca = ['titulo', 'autores', 'editora'];
 const obter = id => document.getElementById(id);
 const normalizar = valor => (valor ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const listarGeneros = valores => valores.some(valor => valor?.trim())
+  ? valores.map(valor => valor?.trim() || 'Não informado').join(' / ')
+  : '';
 let catalogo = [];
 let resultados = [];
 let pagina = 1;
+let termo = '';
+const numeros = new Intl.NumberFormat('pt-BR');
 
 function elemento(tag, classe, texto) {
   const no = document.createElement(tag);
@@ -18,27 +23,29 @@ function elemento(tag, classe, texto) {
 
 function cartao(item) {
   const livro = elemento('article', 'book', '');
-  livro.append(elemento('div', 'code', 'CÓDIGO ' + (item.codigo?.trim() ? item.codigo : '—')));
-  livro.append(elemento('div', 'title', item.titulo?.trim() ? item.titulo : '—'));
+  livro.append(elemento('h2', 'title', item.titulo?.trim() ? item.titulo : '—'));
+  if (item.autores?.trim()) livro.append(elemento('p', 'authors', item.autores));
 
   for (const [rotulo, valor] of [
-    ['Gênero', item.genero_feira_clarim],
-    ['Autores', item.autores],
     ['Editora', item.editora],
+    ['Gênero', listarGeneros(item.generos)],
+    ['Gênero Feira Clarim', listarGeneros(item.generos_feira_clarim)],
   ]) {
     if (!valor?.trim()) continue;
     const campo = elemento('div', 'meta', '');
     campo.append(elemento('b', '', rotulo + ': '), valor);
     livro.append(campo);
   }
+  livro.append(elemento('p', 'code', 'Códigos: ' + item.codigos.join(', ')));
 
   const rodape = elemento('div', 'bottom', '');
   const preco = elemento('div', '', '');
   preco.append(
-    elemento('div', 'price-label', 'PREÇO POR'),
+    elemento('div', 'price-label', 'Preço por exemplar'),
     elemento('div', 'price', item.preco_por?.trim() ? moeda.format(Number(item.preco_por)) : '—'),
   );
-  rodape.append(preco);
+  rodape.append(preco, elemento('div', 'quantity',
+    'Disponíveis na última atualização: ' + item.quantidade_disponivel));
   livro.append(rodape);
   return livro;
 }
@@ -47,9 +54,15 @@ function renderizar() {
   const total = resultados.length;
   const inicio = (pagina - 1) * porPagina;
   const cards = resultados.slice(inicio, inicio + porPagina).map(({ item }) => cartao(item));
-  if (!total) cards.push(elemento('div', 'empty', 'Nenhum livro disponível encontrado.'));
+  if (!total) cards.push(elemento('div', 'empty', termo
+    ? 'Nenhum livro encontrado para esta pesquisa.'
+    : 'Nenhum livro disponível na última atualização.'));
   obter('lista').replaceChildren(...cards);
-  obter('status').textContent = total + ' exemplar(es) disponível(is)';
+  const exemplares = resultados.reduce((soma, { item }) => soma + item.quantidade_disponivel, 0);
+  const quantidade = numeros.format(exemplares) + (exemplares === 1 ? ' exemplar' : ' exemplares');
+  obter('status').textContent = termo
+    ? numeros.format(total) + (total === 1 ? ' título encontrado' : ' títulos encontrados') + ' · ' + quantidade
+    : quantidade + ' na última atualização';
   obter('pagina').textContent = 'Página ' + pagina + ' de ' + Math.max(1, Math.ceil(total / porPagina));
   obter('anterior').disabled = pagina === 1;
   obter('proximo').disabled = inicio + porPagina >= total;
@@ -61,13 +74,21 @@ function mudarPagina(delta) {
   window.scrollTo({ top: 0 });
 }
 
-obter('pesquisa').addEventListener('submit', evento => {
-  evento.preventDefault();
+function pesquisar() {
   if (obter('busca').disabled) return;
-  const termo = normalizar(obter('busca').value.trim());
+  termo = normalizar(obter('busca').value.trim());
   resultados = catalogo.filter(({ campos }) => campos.some(campo => campo.includes(termo)));
   pagina = 1;
   renderizar();
+}
+
+obter('pesquisa').addEventListener('submit', evento => {
+  evento.preventDefault();
+  pesquisar();
+});
+
+obter('busca').addEventListener('input', evento => {
+  if (termo && !evento.target.value.trim()) pesquisar();
 });
 
 obter('anterior').addEventListener('click', () => mudarPagina(-1));
@@ -78,14 +99,17 @@ async function carregar() {
     const resposta = await fetch('./catalogo.json', { cache: 'no-store' });
     if (!resposta.ok) throw new Error('Catálogo indisponível');
     const dados = await resposta.json();
-    catalogo = dados.itens.map(item => ({
+    catalogo = dados.itens.filter(item => item.quantidade_disponivel > 0).map(item => ({
       item,
-      campos: camposBusca.map(campo => normalizar(item[campo])),
+      campos: [...camposBusca.map(campo => normalizar(item[campo])), ...item.codigos.map(normalizar)],
     }));
     resultados = catalogo;
     renderizar();
-    obter('atualizacao').textContent = 'Catálogo atualizado em: ' + dados.atualizado_em;
+    obter('atualizacao').textContent = 'Catálogo atualizado em ' + dados.atualizado_em;
     obter('atualizacao').hidden = false;
+    obter('total-titulos').textContent = numeros.format(catalogo.length) +
+      (catalogo.length === 1 ? ' título disponível' : ' títulos disponíveis');
+    obter('total-titulos').hidden = false;
     obter('busca').disabled = false;
     obter('pesquisar').disabled = false;
     document.querySelector('.pagination').hidden = false;

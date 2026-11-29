@@ -3,29 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173d62">
+  <meta name="theme-color" content="#173c34">
   <title>FEIRA DO LIVRO ESPÍRITA - U.S.E. - 2026</title>
   <style>
-:root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#23344a;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}header{background:#173d62;color:#fff;padding:28px 18px 25px}header .wrap{max-width:1080px;margin:auto}h1{font-size:clamp(1.5rem,5vw,2rem);margin:0 0 5px}header p{margin:0;color:#d9e8f6;font-size:.95rem}main{max-width:1080px;margin:0 auto;padding:20px 15px 28px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}input{flex:1;min-width:0;width:100%;border:1px solid #b6c6d6;border-radius:12px;padding:14px 13px;font:inherit;background:white}button{border:0;border-radius:11px;background:#155e93;color:white;font:inherit;font-weight:650;padding:12px 16px;cursor:pointer;min-height:46px}button:focus-visible,input:focus-visible{outline:3px solid #79b9eb;outline-offset:2px}button:disabled{opacity:.45;cursor:default}#status{color:#526577;font-size:.91rem;min-height:23px;margin:7px 2px 13px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:13px}.book{background:white;border:1px solid #e1e8f0;border-radius:14px;padding:16px;box-shadow:0 2px 9px #1634540a;display:flex;flex-direction:column;gap:8px;min-width:0}.code{font-size:.75rem;overflow-wrap:anywhere;letter-spacing:.025em;color:#65788c}.title{font-size:1.08rem;font-weight:750;line-height:1.35;overflow-wrap:anywhere}.meta{font-size:.9rem;color:#45566a;overflow-wrap:anywhere}.meta b{color:#334b62}.bottom{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-top:auto;padding-top:10px;border-top:1px solid #edf1f5}.price-label{font-size:.73rem;color:#66788a}.price{font-size:1.3rem;font-weight:800;color:#116447;overflow-wrap:anywhere}.empty{background:white;border-radius:14px;padding:28px;text-align:center;color:#526577;grid-column:1/-1}.pagination{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px 0;flex-wrap:wrap}.pagination span{font-size:.85rem;color:#526577}footer{text-align:center;padding:18px;color:#65778b;font-size:.78rem}@media(max-width:600px){header{padding:23px 16px}main{padding:16px 12px}.toolbar{display:grid;grid-template-columns:1fr}.toolbar button{width:100%}.cards{grid-template-columns:1fr}.book{padding:15px}.pagination{gap:8px}.pagination button{flex:1;max-width:160px}}@media(prefers-reduced-motion:no-preference){button{transition:filter .15s}button:hover:not(:disabled){filter:brightness(1.1)}}
-    .pagination[hidden] { display: none; }
-    h1 { overflow-wrap: anywhere; }
-    #atualizacao { margin: 0 2px 10px; font-size: .875rem; color: #526577; }
-    .toolbar input:disabled { background: #f3f6fa; }
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #203a35;
+      background: #f5f4ed;
+      font-synthesis: none;
+      --ink: #203a35;
+      --muted: #4f615a;
+      --green: #17483e;
+      --line: #d6ddd3;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    [hidden] { display: none !important; }
+    .wrap, main { width: min(100% - 2rem, 84rem); margin-inline: auto; }
+    header {
+      padding-block: clamp(2.5rem, 7vw, 5rem);
+      background: #173c34;
+      color: #fffdf5;
+      border-bottom: 4px solid #c5a66d;
+    }
+
+    h1 {
+      max-width: 20ch;
+      margin: 0;
+      font: 500 clamp(1.9rem, 5vw, 4.4rem)/1.06 var(--serif);
+      overflow-wrap: anywhere;
+    }
+
+    header p {
+      margin: 1rem 0 0;
+      color: #eed5a4;
+      font-size: .87rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+    }
+
+    main { padding-block: 1.5rem 2.5rem; }
+    .overview { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1.25rem; }
+    .overview p { margin: 0; }
+    #atualizacao { color: var(--muted); }
+    #total-titulos { font-weight: 700; }
+
+    .availability {
+      margin: 1rem 0 1.65rem;
+      padding: .85rem 1rem;
+      border: 1px solid #e1d5b8;
+      border-inline-start: 4px solid #a38145;
+      border-radius: .5rem;
+      background: #fcf6e7;
+      color: #51412b;
+      line-height: 1.55;
+    }
+
+    .availability p { margin: 0; }
+    .search-label { display: block; margin-bottom: .45rem; font-weight: 700; }
+    .toolbar { display: grid; gap: .6rem; }
+    input, button { font: inherit; min-height: 48px; border-radius: .5rem; }
+    input { width: 100%; min-width: 0; padding: .7rem .85rem; border: 1px solid #768c80; color: var(--ink); background: #fff; }
+    input::placeholder { color: #55675f; }
+    button { padding: .65rem 1.1rem; border: 1px solid transparent; background: var(--green); color: white; font-weight: 700; cursor: pointer; }
+    button:hover:not(:disabled) { background: #256254; color: white; }
+    button:disabled { opacity: .58; cursor: default; }
+    :focus-visible { outline: 3px solid #936221; outline-offset: 3px; }
+    #status { color: var(--muted); min-height: 1.5rem; margin: 1.35rem 0 .75rem; }
+
+    .cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .book {
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+      min-width: 0;
+      padding: 1.15rem;
+      border: 1px solid var(--line);
+      border-radius: .86rem;
+      background: #fffefa;
+      box-shadow: 0 3px 12px #24382b0b;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+
+    .title { margin: 0; font: 600 1.35rem/1.2 var(--serif); }
+    .authors { margin: 0 0 .3rem; font-weight: 650; }
+    .meta { font-size: .91rem; color: var(--muted); }
+    .meta b { color: var(--ink); }
+    .code { margin: 0 0 .45rem; font-size: .84rem; color: var(--muted); }
+    .bottom { display: grid; justify-items: start; gap: .55rem; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .price-label { color: var(--muted); font-size: .84rem; }
+    .price { color: var(--green); font-size: 1.45rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+    .quantity { padding: .38rem .6rem; border-radius: .4rem; background: #e8f0e8; color: #24493c; font-size: .89rem; font-weight: 650; }
+    .empty { padding: 2rem 1rem; border: 1px dashed #8c9e91; border-radius: .75rem; background: #fffefa; text-align: center; grid-column: 1 / -1; }
+    .pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; margin-top: 1.65rem; }
+    .pagination span { color: var(--muted); }
+    .pagination button { background: #fffefa; color: var(--green); border-color: #80978a; }
+    footer { padding: 1.5rem 1rem; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .88rem; }
+
+    @media (min-width: 40rem) {
+      .toolbar { grid-template-columns: minmax(0, 1fr) auto; max-width: 54rem; }
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 63rem) {
+      .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 82rem) {
+      .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
-      <h1>FEIRA DO LIVRO ESPÍRITA - U.S.E. - 2026</h1>
-      <p>Consulte os exemplares disponíveis na última atualização</p>
+      <h1>FEIRA DO LIVRO ESPÍRITA</h1>
+      <p>U.S.E. - 2026</p>
     </div>
   </header>
   <main>
-    <form class="toolbar" id="pesquisa">
-      <input id="busca" type="search" placeholder="Título, autor, editora ou código" aria-label="Pesquisar livros" disabled>
+    <div class="overview">
+      <p id="atualizacao" hidden></p>
+      <p id="total-titulos" hidden></p>
+    </div>
+    <aside class="availability" aria-label="Aviso de disponibilidade">
+      <p><strong>Disponibilidade:</strong> As quantidades apresentadas correspondem ao momento da última atualização deste catálogo. Após esse horário, exemplares podem ter sido vendidos e a disponibilidade pode ter sido alterada.</p>
+    </aside>
+    <label class="search-label" for="busca">Pesquisar no catálogo</label>
+    <form class="toolbar" id="pesquisa" role="search">
+      <input id="busca" type="search" placeholder="Título, autor, editora ou código" disabled>
       <button id="pesquisar" type="submit" disabled>Pesquisar livros</button>
     </form>
-    <p id="atualizacao" hidden></p>
     <div id="status" role="status">Carregando livros...</div>
     <section id="lista" class="cards" aria-label="Livros disponíveis"></section>
     <nav class="pagination" aria-label="Paginação" hidden>
@@ -34,7 +146,7 @@
       <button id="proximo" type="button" disabled>Próxima</button>
     </nav>
   </main>
-  <footer>Preços e disponibilidade sujeitos a alteração durante a feira.</footer>
+  <footer>FEIRA DO LIVRO ESPÍRITA - U.S.E. - 2026</footer>
   <script>
     const catalogoScript = document.createElement('script');
     const chave = crypto.getRandomValues(new Uint32Array(2)).join('-');
