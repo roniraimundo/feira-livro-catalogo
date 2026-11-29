@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173c34">
-  <title>FEIRA DO LIVRO ESPÍRITA - U.S.E. - 2026</title>
+  <title>FEIRA DO LIVRO ESPÍRITA - U.S.E. Intermunicipal de Matão - 2026</title>
   <style>
     :root {
       color-scheme: light;
@@ -119,13 +119,35 @@
     @media (min-width: 82rem) {
       .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
-  </style>
+  
+    .organizer { display: flex; align-items: center; gap: .6rem; }
+    .header-book { display: block; flex: none; }
+    .header-book-page {
+      transform-origin: 18px center;
+      animation: header-book-turn 10s ease-in-out infinite;
+    }
+
+    @keyframes header-book-turn {
+      0%, 68%, 100% { transform: scaleX(1); opacity: 1; }
+      79% { transform: scaleX(-1); opacity: .65; }
+      83% { transform: scaleX(-1); opacity: 0; }
+      84% { transform: scaleX(1); opacity: 0; }
+      92% { transform: scaleX(1); opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .header-book-page { animation: none; }
+    }
+</style>
 </head>
 <body>
   <header>
     <div class="wrap">
       <h1>FEIRA DO LIVRO ESPÍRITA</h1>
-      <p>U.S.E. - 2026</p>
+      <p class="organizer"><svg class="header-book" width="27" height="23" viewBox="0 0 36 30" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8C14 5 9 4 3 5v17c6-1 11 0 15 3 4-3 9-4 15-3V5c-6-1-11 0-15 3v17"/>
+          <path class="header-book-page" d="M18 9c3-3 7-4 12-4v15c-5 0-9 1-12 4Z" fill="currentColor" fill-opacity=".18"/>
+        </svg><span>U.S.E. Intermunicipal de Matão - 2026</span></p>
     </div>
   </header>
   <main>
@@ -149,7 +171,7 @@
       <button id="proximo" type="button" disabled>Próxima</button>
     </nav>
   </main>
-  <footer>FEIRA DO LIVRO ESPÍRITA - U.S.E. - 2026</footer>
+  <footer>FEIRA DO LIVRO ESPÍRITA - U.S.E. Intermunicipal de Matão - 2026</footer>
   <script>
     const catalogoScript = document.createElement('script');
     const chave = crypto.getRandomValues(new Uint32Array(2)).join('-');
