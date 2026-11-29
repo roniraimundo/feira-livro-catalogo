@@ -28,8 +28,7 @@ function cartao(item) {
 
   for (const [rotulo, valor] of [
     ['Editora', item.editora],
-    ['Gênero', listarGeneros(item.generos)],
-    ['Gênero Feira Clarim', listarGeneros(item.generos_feira_clarim)],
+    ['Gênero Feira', listarGeneros(item.generos_feira_clarim)],
   ]) {
     if (!valor?.trim()) continue;
     const campo = elemento('div', 'meta', '');
