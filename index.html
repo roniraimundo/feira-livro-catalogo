@@ -24,8 +24,8 @@
     [hidden] { display: none !important; }
     .wrap, main { width: min(100% - 2rem, 84rem); margin-inline: auto; }
     header {
-      padding-block: clamp(2.5rem, 7vw, 5rem);
-      background: #173c34;
+      padding-block: clamp(2rem, 5vw, 4rem);
+      background: linear-gradient(115deg, #14362f, #235349);
       color: #fffdf5;
       border-bottom: 4px solid #c5a66d;
     }
@@ -64,10 +64,10 @@
 
     .availability p { margin: 0; }
     .search-label { display: block; margin-bottom: .45rem; font-weight: 700; }
-    .toolbar { display: grid; gap: .6rem; }
+    .toolbar { display: grid; gap: .5rem; padding: .4rem; border: 1px solid var(--line); border-radius: .8rem; background: #fffefa; }
     input, button { font: inherit; min-height: 48px; border-radius: .5rem; }
     input { width: 100%; min-width: 0; padding: .7rem .85rem; border: 1px solid #768c80; color: var(--ink); background: #fff; }
-    input::placeholder { color: #55675f; }
+    input::placeholder { color: #55675f; font-size: .875rem; }
     button { padding: .65rem 1.1rem; border: 1px solid transparent; background: var(--green); color: white; font-weight: 700; cursor: pointer; }
     button:hover:not(:disabled) { background: #256254; color: white; }
     button:disabled { opacity: .58; cursor: default; }
@@ -82,6 +82,7 @@
       min-width: 0;
       padding: 1.15rem;
       border: 1px solid var(--line);
+      border-block-start: 3px solid #b6c8b9;
       border-radius: .86rem;
       background: #fffefa;
       box-shadow: 0 3px 12px #24382b0b;
@@ -94,10 +95,12 @@
     .meta { font-size: .91rem; color: var(--muted); }
     .meta b { color: var(--ink); }
     .code { margin: 0 0 .45rem; font-size: .84rem; color: var(--muted); }
-    .bottom { display: grid; justify-items: start; gap: .55rem; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .bottom { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .65rem; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .price-block { flex: 0 0 auto; max-width: 100%; }
     .price-label { color: var(--muted); font-size: .84rem; }
-    .price { color: var(--green); font-size: 1.45rem; font-weight: 750; font-variant-numeric: tabular-nums; }
-    .quantity { padding: .38rem .6rem; border-radius: .4rem; background: #e8f0e8; color: #24493c; font-size: .89rem; font-weight: 650; }
+    .price { color: var(--green); font-size: 1.45rem; font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; }
+    .quantity { flex: 0 1 9rem; display: grid; gap: .12rem; padding: .35rem .55rem; border-radius: .4rem; background: #e8f0e8; color: #24493c; font-size: .83rem; line-height: 1.25; }
+    .quantity strong { font-size: 1.08rem; font-variant-numeric: tabular-nums; }
     .empty { padding: 2rem 1rem; border: 1px dashed #8c9e91; border-radius: .75rem; background: #fffefa; text-align: center; grid-column: 1 / -1; }
     .pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; margin-top: 1.65rem; }
     .pagination span { color: var(--muted); }
@@ -135,7 +138,7 @@
     </aside>
     <label class="search-label" for="busca">Pesquisar no catálogo</label>
     <form class="toolbar" id="pesquisa" role="search">
-      <input id="busca" type="search" placeholder="Título, autor, editora ou código" disabled>
+      <input id="busca" type="search" placeholder="Pesquisar por título, autor, editora ou gênero..." disabled>
       <button id="pesquisar" type="submit" disabled>Pesquisar livros</button>
     </form>
     <div id="status" role="status">Carregando livros...</div>

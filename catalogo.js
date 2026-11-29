@@ -39,13 +39,17 @@ function cartao(item) {
   livro.append(elemento('p', 'code', 'Códigos: ' + item.codigos.join(', ')));
 
   const rodape = elemento('div', 'bottom', '');
-  const preco = elemento('div', '', '');
+  const preco = elemento('div', 'price-block', '');
   preco.append(
     elemento('div', 'price-label', 'Preço por exemplar'),
     elemento('div', 'price', item.preco_por?.trim() ? moeda.format(Number(item.preco_por)) : '—'),
   );
-  rodape.append(preco, elemento('div', 'quantity',
-    'Disponíveis na última atualização: ' + item.quantidade_disponivel));
+  const quantidade = elemento('div', 'quantity', '');
+  quantidade.append(
+    elemento('span', '', 'Disponíveis na última atualização'),
+    elemento('strong', '', item.quantidade_disponivel),
+  );
+  rodape.append(preco, quantidade);
   livro.append(rodape);
   return livro;
 }
@@ -95,27 +99,38 @@ obter('anterior').addEventListener('click', () => mudarPagina(-1));
 obter('proximo').addEventListener('click', () => mudarPagina(1));
 
 async function carregar() {
+  let dados;
   try {
     const resposta = await fetch('./catalogo.json', { cache: 'no-store' });
     if (!resposta.ok) throw new Error('Catálogo indisponível');
-    const dados = await resposta.json();
+    dados = await resposta.json();
     catalogo = dados.itens.filter(item => item.quantidade_disponivel > 0).map(item => ({
       item,
-      campos: [...camposBusca.map(campo => normalizar(item[campo])), ...item.codigos.map(normalizar)],
+      campos: [
+        ...camposBusca.map(campo => normalizar(item[campo])),
+        ...item.codigos.map(normalizar),
+        ...item.generos.map(normalizar),
+        ...item.generos_feira_clarim.map(normalizar),
+      ],
     }));
-    resultados = catalogo;
-    renderizar();
-    obter('atualizacao').textContent = 'Catálogo atualizado em ' + dados.atualizado_em;
-    obter('atualizacao').hidden = false;
-    obter('total-titulos').textContent = numeros.format(catalogo.length) +
-      (catalogo.length === 1 ? ' título disponível' : ' títulos disponíveis');
-    obter('total-titulos').hidden = false;
-    obter('busca').disabled = false;
-    obter('pesquisar').disabled = false;
-    document.querySelector('.pagination').hidden = false;
   } catch {
     obter('status').textContent = 'Não foi possível carregar o catálogo. Recarregue a página ou verifique se catalogo.json está disponível no servidor.';
+    return;
   }
+
+  resultados = catalogo;
+  renderizar();
+  obter('atualizacao').textContent = 'Catálogo atualizado em ' + dados.atualizado_em;
+  obter('atualizacao').hidden = false;
+  const totalTitulos = obter('total-titulos');
+  if (totalTitulos) {
+    totalTitulos.textContent = numeros.format(catalogo.length) +
+      (catalogo.length === 1 ? ' título disponível' : ' títulos disponíveis');
+    totalTitulos.hidden = false;
+  }
+  obter('busca').disabled = false;
+  obter('pesquisar').disabled = false;
+  document.querySelector('.pagination').hidden = false;
 }
 
 carregar();
