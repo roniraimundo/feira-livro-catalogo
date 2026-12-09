@@ -1,6 +1,6 @@
 {
-    "atualizado_em":  "09/12/2026 às 04:57",
-    "total":  943,
+    "atualizado_em":  "09/12/2026 às 05:35",
+    "total":  940,
     "itens":  [
                   {
                       "titulo":  "1/3 da Vida",
@@ -76,7 +76,6 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "000009",
                                       "000010"
                                   ],
                       "generos":  [
@@ -85,7 +84,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "A Série Psicológica de Joanna de Ângelis - Fundamentação Teórica - Vol. 1",
@@ -127,8 +126,7 @@
                       "editora":  "CEAC",
                       "preco_por":  "27.50",
                       "codigos":  [
-                                      "000015",
-                                      "000016"
+                                      "000015"
                                   ],
                       "generos":  [
                                       "Dissertações"
@@ -136,7 +134,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Abraço à Sombra",
@@ -469,7 +467,6 @@
                       "editora":  "EME",
                       "preco_por":  "35.00",
                       "codigos":  [
-                                      "000072",
                                       "000073"
                                   ],
                       "generos":  [
@@ -478,7 +475,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Alma e Coração",
@@ -774,8 +771,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "37.00",
                       "codigos":  [
-                                      "000101",
-                                      "000102"
+                                      "000101"
                                   ],
                       "generos":  [
                                       "Dissertações"
@@ -783,7 +779,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Amor Entre Guerras",
@@ -825,8 +821,7 @@
                       "editora":  "IDE",
                       "preco_por":  "52.50",
                       "codigos":  [
-                                      "000117",
-                                      "000118"
+                                      "000117"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -834,7 +829,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Amor Pelos Animais (O)",
@@ -1612,7 +1607,6 @@
                       "editora":  "ESPERANCA E CARIDADE",
                       "preco_por":  "19.50",
                       "codigos":  [
-                                      "000206",
                                       "000207"
                                   ],
                       "generos":  [
@@ -1621,7 +1615,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Assuntos da Vida e da Morte",
@@ -1646,8 +1640,7 @@
                       "editora":  "GEEM",
                       "preco_por":  "21.00",
                       "codigos":  [
-                                      "000210",
-                                      "000211"
+                                      "000210"
                                   ],
                       "generos":  [
                                       "Dissertações"
@@ -1655,7 +1648,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Atendimento Fraterno - Projeto Manoel Philomeno Miranda",
@@ -1714,7 +1707,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "37.00",
                       "codigos":  [
-                                      "000221",
                                       "000222"
                                   ],
                       "generos":  [
@@ -1723,7 +1715,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Através do Tempo",
@@ -2401,10 +2393,8 @@
                       "editora":  "FEB",
                       "preco_por":  "48.00",
                       "codigos":  [
-                                      "000300",
                                       "000301",
-                                      "000302",
-                                      "000303"
+                                      "000302"
                                   ],
                       "generos":  [
                                       "Histórico Doutrinário"
@@ -2412,7 +2402,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  4
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Caminho das Virtudes (O)",
@@ -2603,29 +2593,12 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Cartas de Paulo (As) - Vol.2",
-                      "autores":  "Haroldo Dutra Dias",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "47.00",
-                      "codigos":  [
-                                      "000331"
-                                  ],
-                      "generos":  [
-                                      "Evangélico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "FILOSÓFICOS E RELIGIÃO"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
                       "titulo":  "Cartas de uma Morta",
                       "autores":  "Francisco Cândido Xavier / Maria João de Deus",
                       "editora":  "LAKE",
                       "preco_por":  "29.50",
                       "codigos":  [
-                                      "000332",
-                                      "000333"
+                                      "000332"
                                   ],
                       "generos":  [
                                       "Dissertações"
@@ -2633,7 +2606,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Cartilha do Bem - Amar, Educar, Iluminar, Orar, Unir",
@@ -2932,7 +2905,6 @@
                       "editora":  "INTERVIDAS",
                       "preco_por":  "48.50",
                       "codigos":  [
-                                      "000366",
                                       "000367"
                                   ],
                       "generos":  [
@@ -2941,7 +2913,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Chico Xavier: o Voo da Garça",
@@ -3275,8 +3247,7 @@
                       "preco_por":  "49.50",
                       "codigos":  [
                                       "000422",
-                                      "000423",
-                                      "000424"
+                                      "000423"
                                   ],
                       "generos":  [
                                       "Religião"
@@ -3284,7 +3255,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Constelação Familiar",
@@ -3970,23 +3941,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Darwin e Kardec um Diálogo Possível",
-                      "autores":  "Hebe Laghi de Souza",
-                      "editora":  "ALLAN KARDEC",
-                      "preco_por":  "39.00",
-                      "codigos":  [
-                                      "000500",
-                                      "000501"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "De Jesus para os que Sofrem",
                       "autores":  "Clóvis Tavares",
                       "editora":  "DIDIER",
@@ -4043,8 +3997,7 @@
                       "editora":  "INTERVIDAS",
                       "preco_por":  "48.50",
                       "codigos":  [
-                                      "000510",
-                                      "000511"
+                                      "000510"
                                   ],
                       "generos":  [
                                       "Autoconhecimento"
@@ -4052,7 +4005,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Depois da Morte",
@@ -5128,7 +5081,6 @@
                       "editora":  "IDE",
                       "preco_por":  "31.50",
                       "codigos":  [
-                                      "000644",
                                       "000645"
                                   ],
                       "generos":  [
@@ -5137,7 +5089,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Energia dos Chakras - Saúde e Autotransformação",
@@ -5145,7 +5097,6 @@
                       "editora":  "ESPIRITIZAR",
                       "preco_por":  "42.00",
                       "codigos":  [
-                                      "000646",
                                       "000647",
                                       "000648"
                                   ],
@@ -5155,7 +5106,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Energia dos Chakras e o Poder Terapêutico da Fé, da Meditação e da Oração",
@@ -5675,8 +5626,7 @@
                       "editora":  "FEB",
                       "preco_por":  "46.50",
                       "codigos":  [
-                                      "000711",
-                                      "000712"
+                                      "000711"
                                   ],
                       "generos":  [
                                       "Religião"
@@ -5684,7 +5634,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Estesia Ed. 3",
@@ -5812,8 +5762,7 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "000728",
-                                      "000729"
+                                      "000728"
                                   ],
                       "generos":  [
                                       "Autoajuda"
@@ -5821,7 +5770,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Eu Sou Assim!",
@@ -6600,7 +6549,6 @@
                       "editora":  "FEB",
                       "preco_por":  "68.00",
                       "codigos":  [
-                                      "000842",
                                       "000843"
                                   ],
                       "generos":  [
@@ -6609,7 +6557,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Fonte de Paz - Bolso",
@@ -6721,7 +6669,6 @@
                       "editora":  "BOA NOVA",
                       "preco_por":  "40.00",
                       "codigos":  [
-                                      "000856",
                                       "000857",
                                       "000858"
                                   ],
@@ -6731,7 +6678,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Fraude (A)",
@@ -7494,7 +7441,6 @@
                       "editora":  "FEB",
                       "preco_por":  "49.50",
                       "codigos":  [
-                                      "000952",
                                       "000953"
                                   ],
                       "generos":  [
@@ -7503,7 +7449,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Incrível Arte de Desapegar (A)",
@@ -7977,8 +7923,7 @@
                       "preco_por":  "42.50",
                       "codigos":  [
                                       "001014",
-                                      "001015",
-                                      "001016"
+                                      "001015"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -7986,7 +7931,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Joana",
@@ -8233,8 +8178,7 @@
                       "editora":  "GEEM",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "001052",
-                                      "001053"
+                                      "001052"
                                   ],
                       "generos":  [
                                       "Evangélico"
@@ -8242,7 +8186,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Levantar e Seguir",
@@ -8679,8 +8623,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "35.00",
                       "codigos":  [
-                                      "001117",
-                                      "001118"
+                                      "001117"
                                   ],
                       "generos":  [
                                       "Espiritismo"
@@ -8688,7 +8631,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Lágrima do Outro (A)",
@@ -8713,8 +8656,7 @@
                       "editora":  "INTERVIDAS",
                       "preco_por":  "45.50",
                       "codigos":  [
-                                      "001048",
-                                      "001049"
+                                      "001048"
                                   ],
                       "generos":  [
                                       "Família"
@@ -8722,7 +8664,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Lírios Colhidos",
@@ -9414,7 +9356,6 @@
                       "editora":  "GEEM",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001205",
                                       "001206"
                                   ],
                       "generos":  [
@@ -9423,7 +9364,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Mente Saudável, Vida Serena",
@@ -9551,9 +9492,7 @@
                       "editora":  "LETRAMAIS",
                       "preco_por":  "45.50",
                       "codigos":  [
-                                      "001222",
-                                      "001223",
-                                      "001224"
+                                      "001222"
                                   ],
                       "generos":  [
                                       "Autoconhecimento"
@@ -9561,7 +9500,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Minha Família, o mundo e eu",
@@ -9620,11 +9559,9 @@
                       "editora":  "VOZES",
                       "preco_por":  "15.50",
                       "codigos":  [
-                                      "001231",
                                       "001232",
                                       "001233",
                                       "001234",
-                                      "001235",
                                       "001236"
                                   ],
                       "generos":  [
@@ -9633,7 +9570,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  6
+                      "quantidade_disponivel":  4
                   },
                   {
                       "titulo":  "Missionários da Luz",
@@ -9895,8 +9832,7 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "38.00",
                       "codigos":  [
-                                      "001264",
-                                      "001265"
+                                      "001264"
                                   ],
                       "generos":  [
                                       "Autoconhecimento"
@@ -9904,7 +9840,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Na Hora do Adeus",
@@ -10048,7 +9984,6 @@
                       "editora":  "FEB",
                       "preco_por":  "67.00",
                       "codigos":  [
-                                      "001287",
                                       "001288"
                                   ],
                       "generos":  [
@@ -10057,7 +9992,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Nas Trilhas da Imortalidade - A Verdade de Yvonne A. Pereira",
@@ -10373,7 +10308,6 @@
                       "editora":  "FEB",
                       "preco_por":  "56.00",
                       "codigos":  [
-                                      "001330",
                                       "001331",
                                       "001332"
                                   ],
@@ -10383,7 +10317,7 @@
                       "generos_feira_clarim":  [
                                                    "ANDRÉ LUIZ"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Nosso Lar Para Crianças",
@@ -10477,7 +10411,6 @@
                       "editora":  "RECANTO",
                       "preco_por":  "29.00",
                       "codigos":  [
-                                      "001344",
                                       "001345"
                                   ],
                       "generos":  [
@@ -10486,7 +10419,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Novo Testamento (O)",
@@ -10580,8 +10513,7 @@
                       "editora":  "BEZERRA DE MENEZES",
                       "preco_por":  "20.50",
                       "codigos":  [
-                                      "001281",
-                                      "001282"
+                                      "001281"
                                   ],
                       "generos":  [
                                       "Autoajuda"
@@ -10589,7 +10521,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Nós",
@@ -10666,7 +10598,6 @@
                       "editora":  "FEB",
                       "preco_por":  "48.00",
                       "codigos":  [
-                                      "001363",
                                       "001364"
                                   ],
                       "generos":  [
@@ -10675,7 +10606,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Ordem Didática de O Livro dos Espíritos (A)",
@@ -10888,8 +10819,7 @@
                       "editora":  "FEB",
                       "preco_por":  "40.00",
                       "codigos":  [
-                                      "001394",
-                                      "001395"
+                                      "001394"
                                   ],
                       "generos":  [
                                       "Infantojuvenil"
@@ -10897,7 +10827,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Pai, Perdoa-lhes",
@@ -11265,7 +11195,6 @@
                       "editora":  "FEB",
                       "preco_por":  "62.50",
                       "codigos":  [
-                                      "001449",
                                       "001450",
                                       "001451"
                                   ],
@@ -11275,7 +11204,7 @@
                       "generos_feira_clarim":  [
                                                    "EMMANUEL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Paz",
@@ -11368,8 +11297,7 @@
                       "editora":  "ESPERANCA E CARIDADE",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001462",
-                                      "001463"
+                                      "001462"
                                   ],
                       "generos":  [
                                       "Educação"
@@ -11377,7 +11305,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Pedi e Obtereis",
@@ -11393,23 +11321,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Pedra e o Joio (A)",
-                      "autores":  "J. Herculano Pires",
-                      "editora":  "PAIDEIA",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "001466",
-                                      "001467"
-                                  ],
-                      "generos":  [
-                                      "Filosófico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "FILOSÓFICOS E RELIGIÃO"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -11657,7 +11568,6 @@
                       "preco_por":  "55.50",
                       "codigos":  [
                                       "001505",
-                                      "001506",
                                       "001507"
                                   ],
                       "generos":  [
@@ -11666,7 +11576,7 @@
                       "generos_feira_clarim":  [
                                                    "BIOGRÁFICOS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Planos Espirituais, ou Universos Paralelos ?",
@@ -13209,8 +13119,7 @@
                       "editora":  "FEB",
                       "preco_por":  "46.50",
                       "codigos":  [
-                                      "001672",
-                                      "001673"
+                                      "001672"
                                   ],
                       "generos":  [
                                       "Estudo Doutrinário"
@@ -13218,7 +13127,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "S.O.S. Emoções",
@@ -13467,7 +13376,6 @@
                       "editora":  "FEB",
                       "preco_por":  "53.00",
                       "codigos":  [
-                                      "001705",
                                       "001706"
                                   ],
                       "generos":  [
@@ -13476,7 +13384,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Segredo das Estrelas (O)",
@@ -13823,7 +13731,6 @@
                       "editora":  "FE",
                       "preco_por":  "32.00",
                       "codigos":  [
-                                      "001749",
                                       "001750"
                                   ],
                       "generos":  [
@@ -13832,7 +13739,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Ser ou Ter, Eis a Questão",
@@ -14571,8 +14478,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "36.50",
                       "codigos":  [
-                                      "001841",
-                                      "001842"
+                                      "001841"
                                   ],
                       "generos":  [
                                       "Reflexões"
@@ -14580,7 +14486,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Tesouros do Coração",
@@ -14879,7 +14785,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "35.00",
                       "codigos":  [
-                                      "001877",
                                       "001878"
                                   ],
                       "generos":  [
@@ -14888,7 +14793,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Triunfo de uma Alma",
@@ -15475,8 +15380,7 @@
                       "editora":  "FEB",
                       "preco_por":  "44.00",
                       "codigos":  [
-                                      "001964",
-                                      "001965"
+                                      "001964"
                                   ],
                       "generos":  [
                                       "Religião"
@@ -15484,7 +15388,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Vida Feliz",
@@ -15733,7 +15637,6 @@
                       "editora":  "PETIT",
                       "preco_por":  "43.50",
                       "codigos":  [
-                                      "001984",
                                       "001985",
                                       "001986"
                                   ],
@@ -15743,7 +15646,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Vitória do Cristo (A)",
@@ -16025,8 +15928,7 @@
                       "editora":  "EDITORA SINTONIA",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "000613",
-                                      "000614"
+                                      "000613"
                                   ],
                       "generos":  [
                                       "Autoajuda"
@@ -16034,7 +15936,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "É Melhor Ser Amigo!",
