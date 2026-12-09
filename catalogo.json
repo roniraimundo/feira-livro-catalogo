@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "30/11/2026 às 07:57",
+    "atualizado_em":  "09/12/2026 às 04:49",
     "total":  943,
     "itens":  [
                   {
@@ -3742,7 +3742,6 @@
                       "editora":  "FEAL",
                       "preco_por":  "42.50",
                       "codigos":  [
-                                      "000483",
                                       "000484"
                                   ],
                       "generos":  [
@@ -3751,7 +3750,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Curas Espirituais à Luz da Doutrina Espírita",
@@ -4748,7 +4747,6 @@
                       "editora":  "FEB",
                       "preco_por":  "88.00",
                       "codigos":  [
-                                      "000596",
                                       "000597"
                                   ],
                       "generos":  [
@@ -4757,7 +4755,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Dor e Superação",
@@ -13825,7 +13823,6 @@
                       "editora":  "CEAC",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001747",
                                       "001748"
                                   ],
                       "generos":  [
@@ -13834,7 +13831,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Ser Médico e Ser Humano",
@@ -15601,7 +15598,6 @@
                       "editora":  "FEB",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "001956",
                                       "001957"
                                   ],
                       "generos":  [
@@ -15610,7 +15606,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Vida e Valores",
