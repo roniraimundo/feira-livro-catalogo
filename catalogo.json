@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "09/12/2026 às 04:49",
+    "atualizado_em":  "09/12/2026 às 04:57",
     "total":  943,
     "itens":  [
                   {
@@ -1029,7 +1029,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "000129",
                                       "000130"
                                   ],
                       "generos":  [
@@ -1038,7 +1037,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Amorosidade - A Cura da Ferida do Abandono",
@@ -1253,7 +1252,6 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "000160",
                                       "000161"
                                   ],
                       "generos":  [
@@ -1262,7 +1260,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Aprenda a Conversar com Seu Anjo",
@@ -2594,7 +2592,6 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "000328",
                                       "000329"
                                   ],
                       "generos":  [
@@ -2603,7 +2600,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Cartas de Paulo (As) - Vol.2",
@@ -2611,7 +2608,6 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "000330",
                                       "000331"
                                   ],
                       "generos":  [
@@ -2620,7 +2616,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Cartas de uma Morta",
@@ -3623,7 +3619,6 @@
                       "editora":  "GEEM",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "000481",
                                       "000482"
                                   ],
                       "generos":  [
@@ -3632,7 +3627,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Cura Espiritual da Ansiedade",
@@ -4662,7 +4657,6 @@
                       "editora":  "EME",
                       "preco_por":  "32.00",
                       "codigos":  [
-                                      "000584",
                                       "000585"
                                   ],
                       "generos":  [
@@ -4671,7 +4665,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Dois Maiores Amores (Os)",
@@ -4966,7 +4960,6 @@
                       "editora":  "JARDIM DAS OLIVEIRAS",
                       "preco_por":  "31.00",
                       "codigos":  [
-                                      "000619",
                                       "000620"
                                   ],
                       "generos":  [
@@ -4975,7 +4968,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Educandário de Luz",
@@ -7004,8 +6997,7 @@
                       "preco_por":  "42.00",
                       "codigos":  [
                                       "000888",
-                                      "000889",
-                                      "000890"
+                                      "000889"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -7013,7 +7005,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Grito da Terra (O)",
@@ -8258,7 +8250,6 @@
                       "editora":  "FREI LUIZ",
                       "preco_por":  "33.50",
                       "codigos":  [
-                                      "001050",
                                       "001051"
                                   ],
                       "generos":  [
@@ -8267,7 +8258,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Leveza no Dia a Dia",
@@ -9736,7 +9727,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "22.50",
                       "codigos":  [
-                                      "001248",
                                       "001249"
                                   ],
                       "generos":  [
@@ -9745,7 +9735,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Momentos de Saúde e de Consciência",
@@ -9753,8 +9743,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "37.00",
                       "codigos":  [
-                                      "001250",
-                                      "001251"
+                                      "001250"
                                   ],
                       "generos":  [
                                       "Série Psicológica"
@@ -9762,7 +9751,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Morreu e Não Sabia",
@@ -10282,7 +10271,6 @@
                       "editora":  "FEB",
                       "preco_por":  "46.50",
                       "codigos":  [
-                                      "001315",
                                       "001316"
                                   ],
                       "generos":  [
@@ -10291,7 +10279,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "No Rumo do Mundo de Regeneração",
@@ -10901,8 +10889,7 @@
                       "preco_por":  "40.00",
                       "codigos":  [
                                       "001394",
-                                      "001395",
-                                      "001396"
+                                      "001395"
                                   ],
                       "generos":  [
                                       "Infantojuvenil"
@@ -10910,7 +10897,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Pai, Perdoa-lhes",
@@ -13651,7 +13638,6 @@
                       "editora":  "FEB",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "001723",
                                       "001724"
                                   ],
                       "generos":  [
@@ -13660,7 +13646,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Sementes do Evangelho: Fé",
@@ -13668,7 +13654,6 @@
                       "editora":  "FEB",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "001725",
                                       "001726"
                                   ],
                       "generos":  [
@@ -13677,7 +13662,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Sementes do Evangelho: Paz",
@@ -13685,8 +13670,7 @@
                       "editora":  "FEB",
                       "preco_por":  "26.50",
                       "codigos":  [
-                                      "001727",
-                                      "001728"
+                                      "001727"
                                   ],
                       "generos":  [
                                       "Espiritismo"
@@ -13694,7 +13678,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Sempre Há Tempo",
@@ -13873,8 +13857,7 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "47.00",
                       "codigos":  [
-                                      "001755",
-                                      "001756"
+                                      "001755"
                                   ],
                       "generos":  [
                                       "Estudo Bíblico"
@@ -13882,7 +13865,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Serviço de Jesus (A)",
@@ -14504,8 +14487,7 @@
                       "editora":  "IDEAL",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001829",
-                                      "001830"
+                                      "001829"
                                   ],
                       "generos":  [
                                       "Meditações"
@@ -14513,7 +14495,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Tenho Sede - O Evangelho como Terapia para Cura da Ansiedade",
