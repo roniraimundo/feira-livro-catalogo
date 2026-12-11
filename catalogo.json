@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "09/12/2026 às 05:35",
+    "atualizado_em":  "11/12/2026 às 19:16",
     "total":  940,
     "itens":  [
                   {
@@ -2152,7 +2152,6 @@
                       "editora":  "FEB",
                       "preco_por":  "49.50",
                       "codigos":  [
-                                      "000269",
                                       "000270",
                                       "000271"
                                   ],
@@ -2162,7 +2161,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Boas Vibrações",
@@ -2648,7 +2647,6 @@
                       "editora":  "IDE",
                       "preco_por":  "42.00",
                       "codigos":  [
-                                      "000338",
                                       "000339"
                                   ],
                       "generos":  [
@@ -2657,7 +2655,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Casa do Bosque (A)",
@@ -4201,8 +4199,7 @@
                       "editora":  "LIBERDADE \u0026 CONSCIENCIA",
                       "preco_por":  "84.00",
                       "codigos":  [
-                                      "000535",
-                                      "000536"
+                                      "000535"
                                   ],
                       "generos":  [
                                       "Filosófico"
@@ -4210,7 +4207,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Despertar de uma Alma - As Diversas Reencarnações de um Guerreiro Celta desde o Ano de 920 d.C. até os Dias de Hoje",
@@ -5235,8 +5232,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "45.50",
                       "codigos":  [
-                                      "000667",
-                                      "000668"
+                                      "000667"
                                   ],
                       "generos":  [
                                       "Obsessão"
@@ -5244,7 +5240,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Entrega-te a Deus",
@@ -5865,7 +5861,6 @@
                       "preco_por":  "38.00",
                       "codigos":  [
                                       "000741",
-                                      "000742",
                                       "000743"
                                   ],
                       "generos":  [
@@ -5874,7 +5869,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Eurípedes o Espírito e o Compromisso",
@@ -6908,7 +6903,6 @@
                       "editora":  "FEB",
                       "preco_por":  "17.50",
                       "codigos":  [
-                                      "000883",
                                       "000884",
                                       "000885"
                                   ],
@@ -6918,7 +6912,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Grande Conspiração (A)",
@@ -7232,7 +7226,6 @@
                       "editora":  "AME-BRASIL",
                       "preco_por":  "49.00",
                       "codigos":  [
-                                      "000928",
                                       "000929"
                                   ],
                       "generos":  [
@@ -7241,7 +7234,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Homossexualidade Sob a Ótica do Espírito Imortal",
@@ -8946,8 +8939,7 @@
                       "editora":  "ALIANÇA",
                       "preco_por":  "35.00",
                       "codigos":  [
-                                      "001153",
-                                      "001154"
+                                      "001153"
                                   ],
                       "generos":  [
                                       "Filosófico"
@@ -8955,7 +8947,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Maria de Magdala",
@@ -11073,7 +11065,6 @@
                       "editora":  "INTELITERA",
                       "preco_por":  "48.50",
                       "codigos":  [
-                                      "001434",
                                       "001435"
                                   ],
                       "generos":  [
@@ -11082,7 +11073,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Parábolas de Jesus: Evangelho de Lucas (As) - Visão Judaico-Cristã-Espírita",
@@ -12129,8 +12120,7 @@
                       "editora":  "FEB",
                       "preco_por":  "77.00",
                       "codigos":  [
-                                      "001436",
-                                      "001437"
+                                      "001436"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -12138,7 +12128,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Pão Nosso",
@@ -12402,8 +12392,7 @@
                       "editora":  "VIDA E CONSCIENCIA",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "001585",
-                                      "001586"
+                                      "001585"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -12411,7 +12400,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Que Temos de Melhor em Nós (O)",
@@ -13663,8 +13652,7 @@
                       "editora":  "IDEAL",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001740",
-                                      "001741"
+                                      "001740"
                                   ],
                       "generos":  [
                                       "Poesia/Trova"
@@ -13672,7 +13660,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Senzala",
@@ -13986,7 +13974,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "35.00",
                       "codigos":  [
-                                      "001785",
                                       "001786"
                                   ],
                       "generos":  [
@@ -13995,7 +13982,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Sob os Sóis de Capela",
@@ -14818,7 +14805,6 @@
                       "editora":  "CEAC",
                       "preco_por":  "24.50",
                       "codigos":  [
-                                      "001883",
                                       "001884"
                                   ],
                       "generos":  [
@@ -14827,7 +14813,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Tua Fé te Salvou (A)",
