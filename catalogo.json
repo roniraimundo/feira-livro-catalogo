@@ -1,6 +1,6 @@
 {
-    "atualizado_em":  "12/12/2026 às 14:57",
-    "total":  530,
+    "atualizado_em":  "12/12/2026 às 15:57",
+    "total":  365,
     "itens":  [
                   {
                       "titulo":  "10 Coisas Que Você Precisa Saber Antes de Morrer",
@@ -16,23 +16,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "3 Passos do Autoconhecimento (Os)",
-                      "autores":  "Carlos Antônio Baccelli / Irmão José",
-                      "editora":  "LEEPP",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "000007",
-                                      "000008"
-                                  ],
-                      "generos":  [
-                                      "Filosófico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "FILOSÓFICOS E RELIGIÃO"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -69,23 +52,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Abraço à Sombra",
-                      "autores":  "Daniela Migliari",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "55.50",
-                      "codigos":  [
-                                      "000017",
-                                      "000018"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Adeus Solidão",
                       "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
                       "editora":  "GEEM",
@@ -99,23 +65,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Adolescência e Vida",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "000032",
-                                      "000033"
-                                  ],
-                      "generos":  [
-                                      "Comportamento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -134,24 +83,6 @@
                                                    "ROMANCE"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Agenda Cristã",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "36.00",
-                      "codigos":  [
-                                      "000036",
-                                      "000037",
-                                      "000038"
-                                  ],
-                      "generos":  [
-                                      "Mensagens Espíritas"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Agenda de Luz",
@@ -205,40 +136,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Ajuda-te e o Céu te Ajudará",
-                      "autores":  "Carlos Antônio Baccelli / Irmão José",
-                      "editora":  "LEEPP",
-                      "preco_por":  "29.50",
-                      "codigos":  [
-                                      "000045",
-                                      "000046"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Alegria de Viver",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "22.50",
-                      "codigos":  [
-                                      "000051",
-                                      "000052"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Alerta",
                       "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
                       "editora":  "LEAL",
@@ -252,23 +149,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Algemas Invisíveis",
-                      "autores":  "Adeilson S. Salles",
-                      "editora":  "CEAC",
-                      "preco_por":  "27.50",
-                      "codigos":  [
-                                      "000063",
-                                      "000064"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -542,73 +422,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Amor no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "16.00",
-                      "codigos":  [
-                                      "000119",
-                                      "000120"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Amor, Imbatível Amor",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "000130"
-                                  ],
-                      "generos":  [
-                                      "Série Psicológica"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Amorosidade - A Cura da Ferida do Abandono",
-                      "autores":  "Wanderley Soares de Oliveira / Ermance Dufaux",
-                      "editora":  "DUFAUX",
-                      "preco_por":  "53.00",
-                      "codigos":  [
-                                      "000133",
-                                      "000134"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Amorterapia",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "22.50",
-                      "codigos":  [
-                                      "000135",
-                                      "000136"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Animais na Escola Evolutiva - Segundo as Obras de André Luiz",
                       "autores":  "Irvênia L. S. Prada",
                       "editora":  "FE",
@@ -643,23 +456,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Ansiedade e Felicidade",
-                      "autores":  "Leonardo Machado",
-                      "editora":  "LEAL",
-                      "preco_por":  "30.00",
-                      "codigos":  [
-                                      "000143",
-                                      "000144"
-                                  ],
-                      "generos":  [
-                                      "Ansiedade"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Ante os Tempos Novos",
                       "autores":  "Divaldo Pereira Franco / Suely Caldas Schubert",
                       "editora":  "LEAL",
@@ -670,23 +466,6 @@
                                   ],
                       "generos":  [
                                       "Dissertações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ante os que Partiram",
-                      "autores":  "Therezinha Oliveira",
-                      "editora":  "ALLAN KARDEC",
-                      "preco_por":  "4.00",
-                      "codigos":  [
-                                      "000147",
-                                      "000148"
-                                  ],
-                      "generos":  [
-                                      "Vida no Além"
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
@@ -779,23 +558,6 @@
                       "quantidade_disponivel":  3
                   },
                   {
-                      "titulo":  "Aprendendo a se Amar - Você é o próximo mais próximo de você",
-                      "autores":  "Cezar Braga Said / José Carlos de Lucca",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "000165",
-                                      "000166"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Aprendendo com os Espíritos",
                       "autores":  "Rafael de Figueiredo / Lúcia / Frei Felipe",
                       "editora":  "BOA NOVA",
@@ -813,62 +575,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Arara da Esperança - Mensagens de Otimismo - Reflexões",
-                      "autores":  "Lourival Lopes",
-                      "editora":  "OTIMISMO",
-                      "preco_por":  "12.00",
-                      "codigos":  [
-                                      "000172",
-                                      "000173"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Arara da Felicidade - Mensagens de Otimismo - Reflexões",
-                      "autores":  "Lourival Lopes",
-                      "editora":  "OTIMISMO",
-                      "preco_por":  "12.00",
-                      "codigos":  [
-                                      "000174",
-                                      "000175"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Arara da Sabedoria - Mensagens de Otimismo - Reflexões",
                       "autores":  "Lourival Lopes",
                       "editora":  "OTIMISMO",
                       "preco_por":  "12.00",
                       "codigos":  [
                                       "000176"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Arara do Otimismo - Mensagens de Esperanças - Reflexões",
-                      "autores":  "Lourival Lopes",
-                      "editora":  "OTIMISMO",
-                      "preco_por":  "12.00",
-                      "codigos":  [
-                                      "000181"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -946,41 +658,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Arte de Seguir em Frente (A)",
-                      "autores":  "André Trigueiro",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000192",
-                                      "000193",
-                                      "000194"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Arte do Re Encontro Casamento (A)",
-                      "autores":  "Alberto Almeida / Joanna de Ângelis",
-                      "editora":  "FEP",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000197",
-                                      "000198"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Aspectos Psiquiátricos e Espirituais nos Transtornos Emocionais",
                       "autores":  "Divaldo Pereira Franco / Washington Luiz Nogueira Fernandes",
                       "editora":  "LEAL",
@@ -1049,23 +726,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Atendimento Fraterno - Projeto Manoel Philomeno Miranda",
-                      "autores":  "Divaldo Pereira Franco / Projeto Manoel Philomeno de Miranda / João Neves / José Ferraz / Nilo Calazans",
-                      "editora":  "LEAL",
-                      "preco_por":  "31.50",
-                      "codigos":  [
-                                      "000217",
-                                      "000218"
-                                  ],
-                      "generos":  [
-                                      "Orientação e Consolo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Atenção",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "IDE",
@@ -1080,23 +740,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Atitude - Reflexões e Posturas que Trazem Paz",
-                      "autores":  "Andrei Moreira",
-                      "editora":  "INFINDA",
-                      "preco_por":  "59.50",
-                      "codigos":  [
-                                      "000219",
-                                      "000220"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Através do Tempo",
@@ -1114,24 +757,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Até que a Posse nos Separe: Psicanálise do Feminicídio e da Mente que se....",
-                      "autores":  "Adeilson S. Salles",
-                      "editora":  "INFINDA",
-                      "preco_por":  "62.50",
-                      "codigos":  [
-                                      "000212",
-                                      "000213",
-                                      "000214"
-                                  ],
-                      "generos":  [
-                                      "Relacionamentos"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Aulas da Vida",
@@ -1184,23 +809,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Autoamor e Outras Potências da Alma",
-                      "autores":  "Andrei Moreira / Dias da Cruz",
-                      "editora":  "INFINDA",
-                      "preco_por":  "52.50",
-                      "codigos":  [
-                                      "000231",
-                                      "000232"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Autocura - Luz do Espiritismo  (A)",
                       "autores":  "Juliano P. Fagundes",
                       "editora":  "EME",
@@ -1214,23 +822,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ave, Cristo!",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "000240",
-                                      "000241"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "EMMANUEL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -1267,24 +858,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ação e Reação",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "000021",
-                                      "000022",
-                                      "000023"
-                                  ],
-                      "generos":  [
-                                      "Vida no Além"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Ações Corajosas para Viver em Paz",
@@ -1351,23 +924,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Bem Vivendo",
-                      "autores":  "Antônio Baduy Filho / André Luiz",
-                      "editora":  "IDE",
-                      "preco_por":  "16.00",
-                      "codigos":  [
-                                      "000256",
-                                      "000257"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Boas Vibrações",
@@ -1469,23 +1025,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Calma, Vai Dar Tudo Certo",
-                      "autores":  "Cleber Galhardi",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000289",
-                                      "000290"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Calvário de Libertação",
                       "autores":  "Divaldo Pereira Franco / Victor Hugo",
                       "editora":  "LEAL",
@@ -1508,8 +1047,7 @@
                       "editora":  "FEB",
                       "preco_por":  "48.00",
                       "codigos":  [
-                                      "000301",
-                                      "000302"
+                                      "000301"
                                   ],
                       "generos":  [
                                       "Histórico Doutrinário"
@@ -1517,7 +1055,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Caminho das Virtudes (O)",
@@ -1537,31 +1075,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Caminho, Verdade e Vida",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "54.50",
-                      "codigos":  [
-                                      "000309",
-                                      "000310",
-                                      "000311"
-                                  ],
-                      "generos":  [
-                                      "Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Caminho, Verdade e Vida  - Bolso",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "000306",
-                                      "000308"
+                                      "000306"
                                   ],
                       "generos":  [
                                       "Religião"
@@ -1569,24 +1088,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Caminhos da Felicidade",
-                      "autores":  "Manolo Quesada",
-                      "editora":  "PETIT",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "000314",
-                                      "000315"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Caminhos de Volta",
@@ -1640,23 +1142,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Caridade no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "16.00",
-                      "codigos":  [
-                                      "000326",
-                                      "000327"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Cartas de Paulo (As) - Vol.1",
                       "autores":  "Haroldo Dutra Dias",
                       "editora":  "INTELITERA",
@@ -1687,23 +1172,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Cartilha do Bem - Amar, Educar, Iluminar, Orar, Unir",
-                      "autores":  "Francisco Cândido Xavier / Meimei / Lourival Bandeira",
-                      "editora":  "FEB",
-                      "preco_por":  "32.00",
-                      "codigos":  [
-                                      "000334",
-                                      "000335"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Casa Assombrada (A)",
@@ -1739,29 +1207,11 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Chegando à Casa Espírita",
-                      "autores":  "Therezinha Oliveira",
-                      "editora":  "ALLAN KARDEC",
-                      "preco_por":  "4.00",
-                      "codigos":  [
-                                      "000364",
-                                      "000365"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Chico Xavier Pede Licença",
                       "autores":  "Francisco Cândido Xavier / Espíritos Diversos / J. Herculano Pires",
                       "editora":  "GEEM",
                       "preco_por":  "21.00",
                       "codigos":  [
-                                      "000380",
                                       "000381"
                                   ],
                       "generos":  [
@@ -1770,7 +1220,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Chico Xavier do Além para Você",
@@ -1788,24 +1238,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Chico Xavier e Seus Ensinamentos - Turma da Mônica",
-                      "autores":  "Luis Hu Rivas / Mauricio de Sousa / Ala Mitchell / LFCX",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "40.00",
-                      "codigos":  [
-                                      "000370",
-                                      "000371",
-                                      "000372"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Chico Xavier o Amigo dos Animais",
@@ -1826,23 +1258,6 @@
                       "quantidade_disponivel":  3
                   },
                   {
-                      "titulo":  "Chão de Flores",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
-                      "editora":  "IDEAL",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000362",
-                                      "000363"
-                                  ],
-                      "generos":  [
-                                      "Poesia/Trova"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Cidades Espirituais - Descrição e Ilustrações das Esferas Espirituais - Capa Dura",
                       "autores":  "Luis Hu Rivas",
                       "editora":  "HU PRODUÇÕES",
@@ -1856,23 +1271,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Cinquenta Anos Depois",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "000388",
-                                      "000390"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "EMMANUEL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -1943,23 +1341,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Com os Olhos do Coração",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "PETIT",
-                      "preco_por":  "41.50",
-                      "codigos":  [
-                                      "000401",
-                                      "000402"
-                                  ],
-                      "generos":  [
-                                      "Família"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Com quem tu Andas?",
                       "autores":  "Jorge Andréa dos Santos / Suely Caldas Schubert / Hermínio Corrêa de Miranda",
                       "editora":  "CARAVANA DE LUZ EDITORA",
@@ -1989,23 +1370,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Como é o seu Anjo da Guarda?",
-                      "autores":  "Danielle V. M. Carvalho / Santiago / Marcelo Lemes",
-                      "editora":  "IDE",
-                      "preco_por":  "18.00",
-                      "codigos":  [
-                                      "000405",
-                                      "000406"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -2050,31 +1414,13 @@
                       "preco_por":  "14.00",
                       "codigos":  [
                                       "000413",
-                                      "000414",
-                                      "000415"
+                                      "000414"
                                   ],
                       "generos":  [
                                       "Mensagens"
                                   ],
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Conflitos Existenciais",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "000416",
-                                      "000417"
-                                  ],
-                      "generos":  [
-                                      "Série Psicológica"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -2092,40 +1438,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Consolador (O)",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "49.50",
-                      "codigos":  [
-                                      "000422",
-                                      "000423"
-                                  ],
-                      "generos":  [
-                                      "Religião"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "FILOSÓFICOS E RELIGIÃO"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Constelação Familiar",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "42.00",
-                      "codigos":  [
-                                      "000425",
-                                      "000426"
-                                  ],
-                      "generos":  [
-                                      "Relacionamentos"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -2164,24 +1476,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Contém Vida!",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000432",
-                                      "000433",
-                                      "000434"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Convivência",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
@@ -2199,24 +1493,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Coragem - Capa Dura",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
-                      "editora":  "FEB",
-                      "preco_por":  "41.50",
-                      "codigos":  [
-                                      "000441",
-                                      "000442",
-                                      "000443"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Coração e Vida",
                       "autores":  "Francisco Cândido Xavier / Maria Dolores",
                       "editora":  "FEB",
@@ -2230,39 +1506,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Crer e Agir",
-                      "autores":  "Francisco Cândido Xavier / Carlos Antônio Baccelli / Emmanuel / Irmão José",
-                      "editora":  "IDEAL",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000448"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Crescendo com Sabedoria",
-                      "autores":  "Anabela Sabino",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000450",
-                                      "000451"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -2284,30 +1527,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Crianças Médiuns",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "000456",
-                                      "000457"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Crianças no Além",
                       "autores":  "Francisco Cândido Xavier / Marcos / Caio Ramacciotti / Henrique S. Martin",
                       "editora":  "GEEM",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "000458",
-                                      "000459"
+                                      "000458"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -2315,7 +1540,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Cuidando da sua Criança Interior",
@@ -2332,73 +1557,6 @@
                                                    "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Cultive-se",
-                      "autores":  "Cezar Braga Said / Sylvia Vianna Said",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "52.50",
-                      "codigos":  [
-                                      "000467",
-                                      "000468"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Cura",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
-                      "editora":  "GEEM",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000482"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Cura Espiritual da Ansiedade",
-                      "autores":  "Alírio de Cerqueira Filho",
-                      "editora":  "ESPIRITIZAR",
-                      "preco_por":  "42.00",
-                      "codigos":  [
-                                      "000477",
-                                      "000478"
-                                  ],
-                      "generos":  [
-                                      "Cura e Auto Cura"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Cura Pelo Amor (A)",
-                      "autores":  "Sidnei Carvalho / Bezerra de Menezes",
-                      "editora":  "EDITORA DO CONHECIMENTO",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "000479",
-                                      "000480"
-                                  ],
-                      "generos":  [
-                                      "Cura e Auto Cura"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Cura da Depressão Pelo Magnetismo (A)",
@@ -2605,23 +1763,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Deixem-me Viver",
-                      "autores":  "Diversos",
-                      "editora":  "ALLAN KARDEC",
-                      "preco_por":  "4.00",
-                      "codigos":  [
-                                      "000508",
-                                      "000509"
-                                  ],
-                      "generos":  [
-                                      "Aborto"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Depois da Morte",
                       "autores":  "Léon Denis",
                       "editora":  "EDICEL",
@@ -2651,23 +1792,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Descomplicando a Mediunidade",
-                      "autores":  "Fernando Vidya",
-                      "editora":  "VIDA E CONSCIENCIA",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "000520",
-                                      "000521"
-                                  ],
-                      "generos":  [
-                                      "Desenvolvimento Pessoal"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -2723,23 +1847,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Despertando para um Novo Mundo",
-                      "autores":  "Fernando Vidya",
-                      "editora":  "VIDA E CONSCIENCIA",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "000530",
-                                      "000531"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Despertar da Consciência (O): de Sal da Terra a Luz do Mundo",
                       "autores":  "Sebastião Camargo / Léon Denis / Miramez / Ramatís",
                       "editora":  "LIBERDADE \u0026 CONSCIENCIA",
@@ -2754,57 +1861,6 @@
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Deu ruim... Só que não!",
-                      "autores":  "Cleber Galhardi / Rafael Sanches",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000543",
-                                      "000544"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Deus Aguarda",
-                      "autores":  "Francisco Cândido Xavier / Meimei",
-                      "editora":  "GEEM",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000545",
-                                      "000546"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Deus Ajuda",
-                      "autores":  "Lourival Lopes",
-                      "editora":  "OTIMISMO",
-                      "preco_por":  "16.00",
-                      "codigos":  [
-                                      "000547",
-                                      "000548"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Deus na Natureza",
@@ -2841,30 +1897,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Dia Mais Feliz do Mundo (O)",
-                      "autores":  "Danielle V. M. Carvalho / Vanessa Alexandre",
-                      "editora":  "IDE",
-                      "preco_por":  "18.00",
-                      "codigos":  [
-                                      "000553",
-                                      "000554"
-                                  ],
-                      "generos":  [
-                                      "Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Dias Melhores",
                       "autores":  "Carlos Antônio Baccelli / Irmão José",
                       "editora":  "LEEPP",
                       "preco_por":  "29.50",
                       "codigos":  [
-                                      "000559",
-                                      "000560"
+                                      "000559"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -2872,7 +1910,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Dicionário da Alma",
@@ -2926,23 +1964,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Disposição no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "20.00",
-                      "codigos":  [
-                                      "000569",
-                                      "000570"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Divaldo - O Mensageiro da Paz",
                       "autores":  "Daniela Migliari",
                       "editora":  "INTELITERA",
@@ -2990,23 +2011,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Doença e a Lei da Inércia (A)",
-                      "autores":  "Américo Marques Canhoto",
-                      "editora":  "BEZERRA DE MENEZES",
-                      "preco_por":  "17.50",
-                      "codigos":  [
-                                      "000582",
-                                      "000583"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -3074,23 +2078,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Dor e Superação",
-                      "autores":  "Fernando Costa",
-                      "editora":  "EDILUZ",
-                      "preco_por":  "34.50",
-                      "codigos":  [
-                                      "000594",
-                                      "000595"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -3414,23 +2401,6 @@
                       "quantidade_disponivel":  3
                   },
                   {
-                      "titulo":  "Entre a Terra e o Céu",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "000663",
-                                      "000664"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Entre os Dois Mundos",
                       "autores":  "Divaldo Pereira Franco / Manoel Philomeno de Miranda",
                       "editora":  "LEAL",
@@ -3452,8 +2422,7 @@
                       "editora":  "LEAL",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "000671",
-                                      "000672"
+                                      "000671"
                                   ],
                       "generos":  [
                                       "Meditações"
@@ -3461,7 +2430,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Errar é Humano... Perdoar é Canino!",
@@ -3800,40 +2769,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Eu Escolho ser Feliz",
-                      "autores":  "Rossandro Klinjey",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "47.00",
-                      "codigos":  [
-                                      "000728"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Eu Sou Assim!",
-                      "autores":  "Cleber Galhardi",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000730",
-                                      "000731",
-                                      "000732"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Eu Te Amo, Meu Filho! - Educar Com Amor",
                       "autores":  "Brunilde Mendes do Espirito Santo",
                       "editora":  "F.V. LORENZ",
@@ -4024,7 +2959,6 @@
                       "editora":  "FEB",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "000761",
                                       "000762"
                                   ],
                       "generos":  [
@@ -4033,24 +2967,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Evangelho no Lar (Livreto)",
-                      "autores":  "Autores Diversos",
-                      "editora":  "IDE",
-                      "preco_por":  "3.00",
-                      "codigos":  [
-                                      "000764",
-                                      "000765"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Evangelização Mudando Vidas (A)",
@@ -4104,41 +3021,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Evolução em Dois Mundos",
-                      "autores":  "Francisco Cândido Xavier / Waldo Vieira / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "000779",
-                                      "000780",
-                                      "000781"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Excursão de Paz",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
-                      "editora":  "FEB",
-                      "preco_por":  "30.50",
-                      "codigos":  [
-                                      "000784",
-                                      "000785"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Exilados da Capela (Os)",
                       "autores":  "Edgard Armond",
                       "editora":  "ALIANÇA",
@@ -4173,40 +3055,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Felicidade no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "20.00",
-                      "codigos":  [
-                                      "000806",
-                                      "000807"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Feliz - A Arte de Descomplicar",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "38.00",
-                      "codigos":  [
-                                      "000808",
-                                      "000809"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Fenômenos de Teletransportes e Materializações de Espíritos",
                       "autores":  "Paulo Cesar Fructuoso",
                       "editora":  "FREI LUIZ",
@@ -4220,23 +3068,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Filhos: Falar ou Conversar?",
-                      "autores":  "Adeilson S. Salles",
-                      "editora":  "FE",
-                      "preco_por":  "60.00",
-                      "codigos":  [
-                                      "000818",
-                                      "000819"
-                                  ],
-                      "generos":  [
-                                      "Relacionamentos"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -4271,23 +3102,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Flores para alma",
-                      "autores":  "Vera Lúcia Marinzeck de Carvalho / Espíritos Diversos / Patrícia / Antônio Carlos",
-                      "editora":  "PETIT",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "000832",
-                                      "000833"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -4349,7 +3163,6 @@
                       "editora":  "FEB",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "000840",
                                       "000841"
                                   ],
                       "generos":  [
@@ -4358,7 +3171,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Fonte Viva - Capa Dura",
@@ -4382,7 +3195,6 @@
                       "editora":  "BOA NOVA",
                       "preco_por":  "40.00",
                       "codigos":  [
-                                      "000857",
                                       "000858"
                                   ],
                       "generos":  [
@@ -4391,7 +3203,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Fé e Bom Ânimo",
@@ -4407,40 +3219,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Galinha Espiritinha (Bilingue)",
-                      "autores":  "Luis Hu Rivas / Martha Carlin",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "000868",
-                                      "000869"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Girassol que Não Acompanhava o Sol (O)",
-                      "autores":  "Etna Lacerda",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000878",
-                                      "000879"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -4497,23 +3275,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Grito da Terra (O)",
-                      "autores":  "Adeilson S. Salles / André Trigueiro / Rui Joazeiro",
-                      "editora":  "INFINDA",
-                      "preco_por":  "41.50",
-                      "codigos":  [
-                                      "000891",
-                                      "000892"
-                                  ],
-                      "generos":  [
-                                      "Ecologia"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Guia do Aprendiz - Iniciação Espírita Evangélica",
                       "autores":  "Edgard Armond",
                       "editora":  "ALIANÇA",
@@ -4527,40 +3288,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Harmonia no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "20.00",
-                      "codigos":  [
-                                      "000904",
-                                      "000905"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Harmonizando o Espirito - Vol. 1 - Estresse e Hipertensão Arterial",
-                      "autores":  "José Carlos Pereira Jotz",
-                      "editora":  "FERGS",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "000908",
-                                      "000909"
-                                  ],
-                      "generos":  [
-                                      "Cura e Auto Cura"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -4579,23 +3306,6 @@
                                                    "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Help! Me Eduque",
-                      "autores":  "Rossandro Klinjey",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "47.00",
-                      "codigos":  [
-                                      "000910",
-                                      "000911"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Hilárias e Sábias Lições de Chico Xavier",
@@ -4666,30 +3376,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Hora Certa",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "GEEM",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000932",
-                                      "000933"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Há Dois Mil Anos",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
                       "preco_por":  "56.00",
                       "codigos":  [
-                                      "000899",
-                                      "000901"
+                                      "000899"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -4697,24 +3389,7 @@
                       "generos_feira_clarim":  [
                                                    "EMMANUEL"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ideias que Transformam",
-                      "autores":  "Cleber Galhardi / Matheus",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000934",
-                                      "000935"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Iluminação Interior",
@@ -4733,23 +3408,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Iluminuras",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel / César Carneiro de Souza",
-                      "editora":  "VINHA DE LUZ",
-                      "preco_por":  "20.50",
-                      "codigos":  [
-                                      "000945",
-                                      "000946"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Imensidão dos Sentidos (A)",
@@ -4785,23 +3443,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Incrível Arte de Desapegar (A)",
-                      "autores":  "Cherrine Cardoso",
-                      "editora":  "VIDA E CONSCIENCIA",
-                      "preco_por":  "20.00",
-                      "codigos":  [
-                                      "000954",
-                                      "000955"
-                                  ],
-                      "generos":  [
-                                      "Desenvolvimento Pessoal"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Indulgência",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "IDE",
@@ -4834,24 +3475,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Instruções para a Vida",
-                      "autores":  "Francisco Cândido Xavier / Neio Lúcio / Cezar Carneiro de Souza",
-                      "editora":  "VINHA DE LUZ",
-                      "preco_por":  "17.50",
-                      "codigos":  [
-                                      "000965",
-                                      "000966",
-                                      "000967"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Intercâmbio do Bem",
@@ -4939,23 +3562,6 @@
                       "quantidade_disponivel":  3
                   },
                   {
-                      "titulo":  "Jardim Encantado (O)",
-                      "autores":  "Brunilde Mendes do Espirito Santo / Icléia / Thiago Censi",
-                      "editora":  "LAR DE TEREZA",
-                      "preco_por":  "9.00",
-                      "codigos":  [
-                                      "000986",
-                                      "000987"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Jesus \u0026 Cristo",
                       "autores":  "Adenáuer Novaes",
                       "editora":  "FUNDACAO LAR HARMONIA",
@@ -4989,24 +3595,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Jesus e o Lar - Cartilha",
-                      "autores":  "Autores Diversos",
-                      "editora":  "AUTA DE SOUZA",
-                      "preco_por":  "13.50",
-                      "codigos":  [
-                                      "000994",
-                                      "000995",
-                                      "000996"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Jesus em Nós",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "GEEM",
@@ -5029,9 +3617,7 @@
                       "editora":  "BOA NOVA",
                       "preco_por":  "40.00",
                       "codigos":  [
-                                      "001001",
-                                      "001002",
-                                      "001003"
+                                      "001001"
                                   ],
                       "generos":  [
                                       "Infantojuvenil"
@@ -5039,7 +3625,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Jesus no Teu Dia-a-Dia",
@@ -5047,8 +3633,7 @@
                       "editora":  "DIDIER",
                       "preco_por":  "33.50",
                       "codigos":  [
-                                      "001004",
-                                      "001005"
+                                      "001004"
                                   ],
                       "generos":  [
                                       "Dissertações"
@@ -5056,24 +3641,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Jesus, a Inspiração das Relações Luminosas",
-                      "autores":  "Wanderley Soares de Oliveira / Ermance Dufaux",
-                      "editora":  "DUFAUX",
-                      "preco_por":  "51.00",
-                      "codigos":  [
-                                      "001008",
-                                      "001009"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Joanna e Jesus Uma História de Amor",
@@ -5126,23 +3694,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Juntos Venceremos",
-                      "autores":  "Francisco Cândido Xavier / Carlos Antônio Baccelli / Espíritos Diversos",
-                      "editora":  "IDEAL",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "001034",
-                                      "001035"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Juntos a Jesus",
                       "autores":  "Joaquim Bueno Neto",
                       "editora":  "IDE",
@@ -5156,23 +3707,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Leis Morais \u0026 Saúde Mental",
-                      "autores":  "Sérgio Luis da Silva Lopes",
-                      "editora":  "FERGS",
-                      "preco_por":  "31.50",
-                      "codigos":  [
-                                      "001044",
-                                      "001045"
-                                  ],
-                      "generos":  [
-                                      "Saúde"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -5194,45 +3728,11 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Levantar e Seguir",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "FREI LUIZ",
-                      "preco_por":  "33.50",
-                      "codigos":  [
-                                      "001051"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Leveza no Dia a Dia",
-                      "autores":  "Adenáuer Novaes",
-                      "editora":  "FUNDACAO LAR HARMONIA",
-                      "preco_por":  "20.00",
-                      "codigos":  [
-                                      "001054",
-                                      "001055"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Libertação",
                       "autores":  "Francisco Cândido Xavier / André Luiz",
                       "editora":  "FEB",
                       "preco_por":  "53.50",
                       "codigos":  [
-                                      "001060",
                                       "001061"
                                   ],
                       "generos":  [
@@ -5241,24 +3741,7 @@
                       "generos_feira_clarim":  [
                                                    "ANDRÉ LUIZ"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Libertação Pelo Amor",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "37.00",
-                      "codigos":  [
-                                      "001058",
-                                      "001059"
-                                  ],
-                      "generos":  [
-                                      "Orientação e Consolo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Libertação no lar",
@@ -5312,23 +3795,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Livrinho dos Espíritos (O)",
-                      "autores":  "Laura Bergallo",
-                      "editora":  "LACHATRE",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "001088",
-                                      "001089"
-                                  ],
-                      "generos":  [
-                                      "Juvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Livro - Agenda Reforma Íntima - Exercitando o Otimismo e o Bom Ânimo",
@@ -5414,24 +3880,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Lições da Vida",
-                      "autores":  "Carlos Antônio Baccelli / Irmão José",
-                      "editora":  "DIDIER",
-                      "preco_por":  "33.50",
-                      "codigos":  [
-                                      "001063",
-                                      "001064",
-                                      "001065"
-                                  ],
-                      "generos":  [
-                                      "Dissertações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Lições de um Suicida",
                       "autores":  "Abel Sidney",
                       "editora":  "ALLAN KARDEC",
@@ -5445,58 +3893,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Lições para uma Vida Feliz",
-                      "autores":  "Roberto Diógenes / Demetrius",
-                      "editora":  "LÚMEN",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "001070",
-                                      "001071"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Lobo Mau Reencarnado (O)",
-                      "autores":  "Roque Jacintho",
-                      "editora":  "LUZ NO LAR",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "001108",
-                                      "001109",
-                                      "001110"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Luana, a Amiga das Estrelas",
-                      "autores":  "Cleber Galhardi",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "001111",
-                                      "001112"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -5529,22 +3925,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Léon Denis Fala aos Jovens",
-                      "autores":  "Adeilson S. Salles",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "45.50",
-                      "codigos":  [
-                                      "001048"
-                                  ],
-                      "generos":  [
-                                      "Família"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  1
                   },
@@ -5635,23 +4015,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Mais Perto",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "GEEM",
-                      "preco_por":  "15.50",
-                      "codigos":  [
-                                      "001135",
-                                      "001136"
-                                  ],
-                      "generos":  [
-                                      "Dissertações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Mais Vida",
                       "autores":  "Eurícledes Formiga / Francisco Cândido Xavier / Espíritos Diversos",
                       "editora":  "FEB",
@@ -5666,23 +4029,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Mamãe, Como Nascem as Fadas ?",
-                      "autores":  "Andrei Moreira / Bianca Ganuza / Patrícia Tavares",
-                      "editora":  "AME-MG",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "001139",
-                                      "001140"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Manual Prático do Espírita",
@@ -5752,23 +4098,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Martinha Quer Saber, e Você ?",
-                      "autores":  "Danielle V. M. Carvalho / Augusto Cezar Netto",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "001157",
-                                      "001158"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Material de Construção",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
@@ -5785,39 +4114,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Mecanismos da Mediunidade",
-                      "autores":  "Francisco Cândido Xavier / Waldo Vieira / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "001167"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Mecanismos da Mediunidade - Vol. 11",
-                      "autores":  "Francisco Cândido Xavier / Waldo Vieira / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "001165",
-                                      "001166"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Medicina e Ectoplasmia",
                       "autores":  "Paulo Cesar Fructuoso",
                       "editora":  "FREI LUIZ",
@@ -5831,40 +4127,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Meditação e Espiritismo",
-                      "autores":  "Cezar Braga Said / Sylvia Vianna Said",
-                      "editora":  "INFINDA",
-                      "preco_por":  "45.50",
-                      "codigos":  [
-                                      "001173",
-                                      "001174"
-                                  ],
-                      "generos":  [
-                                      "Meditação"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Meditação: Conexões médico-espíritas",
-                      "autores":  "Paulo Rogério Dalla Colleta de Aguiar",
-                      "editora":  "AME-BRASIL",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "001175",
-                                      "001176"
-                                  ],
-                      "generos":  [
-                                      "Meditação"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -5972,57 +4234,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Menina da Saia Mágica  (A)",
-                      "autores":  "Cezar Braga Said / Rafael Tonassi / Verônica Fukuda",
-                      "editora":  "INFINDA",
-                      "preco_por":  "27.50",
-                      "codigos":  [
-                                      "001198",
-                                      "001199"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Menino Chico Uma História para Contar",
-                      "autores":  "Adeilson S. Salles",
-                      "editora":  "FEB",
-                      "preco_por":  "33.50",
-                      "codigos":  [
-                                      "001200"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Mensageiros (Os)",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "001202",
-                                      "001203",
-                                      "001204"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Mente Saudável, Vida Serena",
                       "autores":  "Arnaldo Divo Rodrigues de Camargo / Donizete Pinheiro",
                       "editora":  "EME",
@@ -6036,23 +4247,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Mente Sã",
-                      "autores":  "Agnaldo Paviani / Amigo Espiritual",
-                      "editora":  "EDITORA SINTONIA",
-                      "preco_por":  "45.50",
-                      "codigos":  [
-                                      "001207",
-                                      "001208"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -6072,77 +4266,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Meu Pequeno Evangelho - Turma da Mônica",
-                      "autores":  "Luis Hu Rivas / Ala Mitchell / Mauricio de Sousa",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "40.00",
-                      "codigos":  [
-                                      "001219",
-                                      "001220",
-                                      "001221"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Mind - Conheça e Organize a Sua Casa Mental",
-                      "autores":  "Haroldo Dutra Dias",
-                      "editora":  "LETRAMAIS",
-                      "preco_por":  "45.50",
-                      "codigos":  [
-                                      "001222"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Minutos de Sabedoria",
-                      "autores":  "Carlos Torres Pastorino",
-                      "editora":  "VOZES",
-                      "preco_por":  "15.50",
-                      "codigos":  [
-                                      "001232",
-                                      "001233",
-                                      "001234",
-                                      "001236"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  4
-                  },
-                  {
-                      "titulo":  "Missionários da Luz",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "55.00",
-                      "codigos":  [
-                                      "001237",
-                                      "001238",
-                                      "001239"
-                                  ],
-                      "generos":  [
-                                      "Religião"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Mistério da Casa (O)",
@@ -6177,56 +4300,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Momentos de Esperança",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "22.50",
-                      "codigos":  [
-                                      "001244",
-                                      "001245"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Momentos de Iluminação",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "22.50",
-                      "codigos":  [
-                                      "001246",
-                                      "001247"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Momentos de Meditação",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "22.50",
-                      "codigos":  [
-                                      "001249"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Morte, Renascimento, Evolução: uma Biologia Transcendental",
@@ -6297,22 +4370,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Na Escola da Vida - Lições Espirituais para o Bem-Viver",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "38.00",
-                      "codigos":  [
-                                      "001264"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
                       "titulo":  "Na Hora do Adeus",
                       "autores":  "Irene Pacheco Machado / Luiz Sérgio",
                       "editora":  "RECANTO",
@@ -6335,7 +4392,6 @@
                       "editora":  "AME-MG",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "001272",
                                       "001273"
                                   ],
                       "generos":  [
@@ -6344,7 +4400,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Nas Fronteiras da Nova Era",
@@ -6378,24 +4434,6 @@
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Natal de Mariazinha",
-                      "autores":  "Grupo Espirita Esperança e Caridade / Sophia Bonetti Vieira",
-                      "editora":  "ESPERANCA E CARIDADE",
-                      "preco_por":  "10.50",
-                      "codigos":  [
-                                      "001295",
-                                      "001296",
-                                      "001297"
-                                  ],
-                      "generos":  [
-                                      "Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Natal de Sabina",
@@ -6450,24 +4488,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "No Mundo Maior",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "53.50",
-                      "codigos":  [
-                                      "001312",
-                                      "001313",
-                                      "001314"
-                                  ],
-                      "generos":  [
-                                      "Filosófico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "No Rumo do Mundo de Regeneração",
                       "autores":  "Divaldo Pereira Franco / Manoel Philomeno de Miranda",
                       "editora":  "LEAL",
@@ -6485,24 +4505,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Nos Domínios da Mediunidade - Vol. 8",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "001321",
-                                      "001322",
-                                      "001323"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Nosso Chico",
                       "autores":  "Saulo Gomes",
                       "editora":  "INTERVIDAS",
@@ -6516,56 +4518,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Nosso Lar - vol. 1",
-                      "autores":  "Francisco Cândido Xavier / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "001331"
-                                  ],
-                      "generos":  [
-                                      "Vida no Além"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Nosso Lar Para Crianças",
-                      "autores":  "Adeilson S. Salles / Luciano Felix / Téo Pinheiro",
-                      "editora":  "FEB",
-                      "preco_por":  "30.50",
-                      "codigos":  [
-                                      "001333",
-                                      "001334"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Nosso Lar: o Livrinho Divertido (Novo Formato)",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "FEB",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "001335",
-                                      "001336"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -6634,24 +4586,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Não Desistas de Ti - Bolso",
-                      "autores":  "Carlos Antônio Baccelli / Irmão José",
-                      "editora":  "DIDIER",
-                      "preco_por":  "33.50",
-                      "codigos":  [
-                                      "001278",
-                                      "001279",
-                                      "001280"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Nós",
@@ -6788,23 +4722,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Outro Lar - Uma Viagem de Muitos Ensinamentos - Turma da Mônica",
-                      "autores":  "Luis Hu Rivas / Ala Mitchell / Mauricio de Sousa",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "40.00",
-                      "codigos":  [
-                                      "001382",
-                                      "001383"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Ouça o seu Coração",
                       "autores":  "Cezar Braga Said",
                       "editora":  "INFINDA",
@@ -6902,23 +4819,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Palavras Sublimes",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos / João Marcos Weguelin",
-                      "editora":  "VINHA DE LUZ",
-                      "preco_por":  "33.50",
-                      "codigos":  [
-                                      "001413",
-                                      "001414"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -7039,30 +4939,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Para o Dia Nascer Feliz",
-                      "autores":  "José Carlos de Lucca",
-                      "editora":  "PETIT",
-                      "preco_por":  "40.00",
-                      "codigos":  [
-                                      "001420",
-                                      "001421"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Parnaso de Além-Túmulo",
                       "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
                       "editora":  "FEB",
                       "preco_por":  "88.00",
                       "codigos":  [
-                                      "001438",
-                                      "001439"
+                                      "001438"
                                   ],
                       "generos":  [
                                       "Poesia"
@@ -7070,7 +4952,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Parábolas Do Amor",
@@ -7158,23 +5040,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Paulo e Estevão",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "62.50",
-                      "codigos":  [
-                                      "001450",
-                                      "001451"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "EMMANUEL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Paz",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
@@ -7188,23 +5053,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Paz e Renovação",
-                      "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
-                      "editora":  "IDE",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "001456",
-                                      "001457"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -7289,23 +5137,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Perdão como Caminho... e o Caminho do Perdão (O)",
-                      "autores":  "Alberto Almeida",
-                      "editora":  "JARDIM DAS OLIVEIRAS",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "001476",
-                                      "001477"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -7411,91 +5242,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Plenitude",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "001514",
-                                      "001515"
-                                  ],
-                      "generos":  [
-                                      "Série Psicológica"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Poder das Palavras (O)",
-                      "autores":  "Sandra Maria Borba Pereira / Verônica Fukuda",
-                      "editora":  "FEP",
-                      "preco_por":  "20.50",
-                      "codigos":  [
-                                      "001516",
-                                      "001517"
-                                  ],
-                      "generos":  [
-                                      "Evangelização"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Poderes da Alma",
-                      "autores":  "Manolo Quesada",
-                      "editora":  "PETIT",
-                      "preco_por":  "35.00",
-                      "codigos":  [
-                                      "001518",
-                                      "001519"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Por que não Eu?",
-                      "autores":  "Cleber Galhardi / Rafael Sanches",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "001524",
-                                      "001525"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Prazer de Viver",
-                      "autores":  "Ermance Dufaux / Wanderley Soares de Oliveira",
-                      "editora":  "DUFAUX",
-                      "preco_por":  "49.00",
-                      "codigos":  [
-                                      "001536",
-                                      "001537"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Praça da Amizade",
                       "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
                       "editora":  "FEB",
@@ -7509,23 +5255,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Prece e Amizades (A)",
-                      "autores":  "Roque Jacintho",
-                      "editora":  "LUZ NO LAR",
-                      "preco_por":  "15.50",
-                      "codigos":  [
-                                      "001540",
-                                      "001541"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -7569,8 +5298,7 @@
                       "editora":  "GEEM",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "001546",
-                                      "001547"
+                                      "001546"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -7578,7 +5306,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Presença de Luz",
@@ -7615,24 +5343,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Princesa Cáritas (A)",
-                      "autores":  "Larissa Chaves / Luminar PML",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "27.50",
-                      "codigos":  [
-                                      "001552",
-                                      "001553",
-                                      "001554"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Pronto Socorro",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
@@ -7663,23 +5373,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Psicologia da Gratidão",
-                      "autores":  "Divaldo Pereira Franco / Joanna de Ângelis",
-                      "editora":  "LEAL",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "001563",
-                                      "001564"
-                                  ],
-                      "generos":  [
-                                      "Série Psicológica"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -7745,23 +5438,6 @@
                                   ],
                       "generos":  [
                                       "Dissertações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Pão Nosso",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "54.50",
-                      "codigos":  [
-                                      "001417",
-                                      "001418"
-                                  ],
-                      "generos":  [
-                                      "Espiritismo"
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
@@ -7854,40 +5530,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Qual a Medida do Seu Amor?",
-                      "autores":  "Wanderley Soares de Oliveira / Ermance Dufaux",
-                      "editora":  "DUFAUX",
-                      "preco_por":  "45.00",
-                      "codigos":  [
-                                      "001569",
-                                      "001570"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Qual é a sua Dor?",
-                      "autores":  "Marlon Reikdal",
-                      "editora":  "VOZES",
-                      "preco_por":  "31.50",
-                      "codigos":  [
-                                      "001571",
-                                      "001572"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Que Você Precisa Saber (O)",
                       "autores":  "Zaquie Meredith",
                       "editora":  "OTIMISMO",
@@ -7901,73 +5543,6 @@
                                   ],
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Questão Espiritual dos Animais (A)",
-                      "autores":  "Irvênia L. S. Prada",
-                      "editora":  "FE",
-                      "preco_por":  "76.00",
-                      "codigos":  [
-                                      "001596"
-                                  ],
-                      "generos":  [
-                                      "Científico"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "Quiz Espírita",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "001597",
-                                      "001598"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Rapidinho",
-                      "autores":  "Francisco Cândido Xavier / Jair Presente",
-                      "editora":  "GEEM",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "001601",
-                                      "001602"
-                                  ],
-                      "generos":  [
-                                      "Meditações"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ravi - o Espelho que Aprendeu a Brilhar",
-                      "autores":  "Daniela Migliari / Rafaela Migliari",
-                      "editora":  "GÔGO",
-                      "preco_por":  "31.00",
-                      "codigos":  [
-                                      "001603",
-                                      "001604"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
                                                ],
                       "quantidade_disponivel":  2
                   },
@@ -8006,57 +5581,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Reconcilia-te: As Faces Ocultas da Culpa",
-                      "autores":  "Adriane Bacarin",
-                      "editora":  "SER PRODUÇÕES",
-                      "preco_por":  "42.00",
-                      "codigos":  [
-                                      "001617",
-                                      "001618"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Reconciliação",
-                      "autores":  "Andrei Moreira",
-                      "editora":  "INFINDA",
-                      "preco_por":  "52.50",
-                      "codigos":  [
-                                      "001615",
-                                      "001616"
-                                  ],
-                      "generos":  [
-                                      "Saúde"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Reencarnação Fácil",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "001623",
-                                      "001624"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Refúgio",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
@@ -8072,24 +5596,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Renúncia",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "56.00",
-                      "codigos":  [
-                                      "001645",
-                                      "001646",
-                                      "001647"
-                                  ],
-                      "generos":  [
-                                      "Romance"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "EMMANUEL"
-                                               ],
-                      "quantidade_disponivel":  3
                   },
                   {
                       "titulo":  "Resgate e Amor",
@@ -8109,22 +5615,6 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Respire... Conte até Dez",
-                      "autores":  "Agnaldo Paviani",
-                      "editora":  "EDITORA SINTONIA",
-                      "preco_por":  "29.50",
-                      "codigos":  [
-                                      "001650"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
                       "titulo":  "Rios de Oração",
                       "autores":  "Irene Pacheco Machado / Luiz Sérgio",
                       "editora":  "RECANTO",
@@ -8140,22 +5630,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Rumo Certo",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "46.50",
-                      "codigos":  [
-                                      "001672"
-                                  ],
-                      "generos":  [
-                                      "Estudo Doutrinário"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "S.O.S. Emoções",
@@ -8192,28 +5666,11 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Sabedoria no Dia a Dia",
-                      "autores":  "André Trigueiro",
-                      "editora":  "INTERVIDAS",
-                      "preco_por":  "45.50",
-                      "codigos":  [
-                                      "001677"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
                       "titulo":  "Saudação de Natal",
                       "autores":  "Francisco Cândido Xavier / Espíritos Diversos",
                       "editora":  "FEB",
                       "preco_por":  "29.00",
                       "codigos":  [
-                                      "001682",
                                       "001683"
                                   ],
                       "generos":  [
@@ -8222,25 +5679,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Segredo das Estrelas (O)",
-                      "autores":  "Andrei Moreira / Atividades: Bianca Ganuza / Leonardo Josué",
-                      "editora":  "INFINDA",
-                      "preco_por":  "27.50",
-                      "codigos":  [
-                                      "001707",
-                                      "001708",
-                                      "002017"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Seguindo com Jesus no Dia a Dia",
@@ -8362,41 +5801,6 @@
                       "quantidade_disponivel":  1
                   },
                   {
-                      "titulo":  "Sete Caminhos para o Auto Amor",
-                      "autores":  "Wanderley Soares de Oliveira / Pai João de Angola",
-                      "editora":  "DUFAUX",
-                      "preco_por":  "49.50",
-                      "codigos":  [
-                                      "001759",
-                                      "001760"
-                                  ],
-                      "generos":  [
-                                      "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Sexo e Destino  - Vol. 12",
-                      "autores":  "Francisco Cândido Xavier / Waldo Vieira / André Luiz",
-                      "editora":  "FEB",
-                      "preco_por":  "60.00",
-                      "codigos":  [
-                                      "001765",
-                                      "001766",
-                                      "001767"
-                                  ],
-                      "generos":  [
-                                      "Religião"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "ANDRÉ LUIZ"
-                                               ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
                       "titulo":  "Sinal Verde",
                       "autores":  "Francisco Cândido Xavier / André Luiz",
                       "editora":  "FEB",
@@ -8466,47 +5870,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Tem Espíritos no Banheiro?",
-                      "autores":  "Tatiana Benites",
-                      "editora":  "CORREIO FRATERNO ABC",
-                      "preco_por":  "21.00",
-                      "codigos":  [
-                                      "001815",
-                                      "001816"
-                                  ],
-                      "generos":  [
-                                      "Juvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Tem Espíritos no Escuro?",
-                      "autores":  "Tatiana Benites",
-                      "editora":  "CORREIO FRATERNO ABC",
-                      "preco_por":  "21.00",
-                      "codigos":  [
-                                      "001817",
-                                      "001818"
-                                  ],
-                      "generos":  [
-                                      "Juvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Toinzinho e o Anjo Galdino",
                       "autores":  "Mário Boari Tamassia",
                       "editora":  "LAKE",
                       "preco_por":  "21.00",
                       "codigos":  [
-                                      "001849",
-                                      "001850"
+                                      "001849"
                                   ],
                       "generos":  [
                                       "Infantojuvenil"
@@ -8514,41 +5883,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Transcomunicação Fácil",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "001855",
-                                      "001856"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Transição Fácil",
-                      "autores":  "Luis Hu Rivas",
-                      "editora":  "BOA NOVA",
-                      "preco_por":  "19.00",
-                      "codigos":  [
-                                      "001859",
-                                      "001860"
-                                  ],
-                      "generos":  [
-                                      "Abc do Espiritismo"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Tremi por Dentro",
@@ -8556,7 +5891,6 @@
                       "editora":  "BOA NOVA",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "001870",
                                       "001871"
                                   ],
                       "generos":  [
@@ -8565,7 +5899,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Trevo de Idéias",
@@ -8573,9 +5907,7 @@
                       "editora":  "GEEM",
                       "preco_por":  "14.00",
                       "codigos":  [
-                                      "001872",
-                                      "001873",
-                                      "001874"
+                                      "001873"
                                   ],
                       "generos":  [
                                       "Poesia/Trova"
@@ -8583,25 +5915,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Turma da Mônica Jovem Conhece Violetas Na Janela",
-                      "autores":  "Vera Lúcia Marinzeck de Carvalho / Luis Hu Rivas / Ala Mitchell / Mauricio de Sousa",
-                      "editora":  "PETIT",
-                      "preco_por":  "40.00",
-                      "codigos":  [
-                                      "001887",
-                                      "001888",
-                                      "001889"
-                                  ],
-                      "generos":  [
-                                      "Juvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Valiosos Ensinamentos com Chico Xavier",
@@ -8621,30 +5935,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Venceram",
-                      "autores":  "Francisco Cândido Xavier / Caio Ramacciotti / Espíritos Diversos",
-                      "editora":  "GEEM",
-                      "preco_por":  "15.50",
-                      "codigos":  [
-                                      "001934",
-                                      "001935"
-                                  ],
-                      "generos":  [
-                                      "Mensagem Familiar"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Veredas do Mais Além",
                       "autores":  "Thiago Barbosa / Espíritos Diversos",
                       "editora":  "INTERVIDAS",
                       "preco_por":  "45.50",
                       "codigos":  [
-                                      "001940",
-                                      "001941"
+                                      "001940"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -8652,7 +5948,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Viajaram Mais Cedo",
@@ -8695,7 +5991,6 @@
                       "preco_por":  "56.00",
                       "codigos":  [
                                       "001968",
-                                      "001969",
                                       "001970",
                                       "001971",
                                       "001972"
@@ -8706,23 +6001,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  5
-                  },
-                  {
-                      "titulo":  "Vida e Sexo",
-                      "autores":  "Francisco Cândido Xavier / Emmanuel",
-                      "editora":  "FEB",
-                      "preco_por":  "38.50",
-                      "codigos":  [
-                                      "001957"
-                                  ],
-                      "generos":  [
-                                      "Estudo Doutrinário"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
-                                               ],
-                      "quantidade_disponivel":  1
+                      "quantidade_disponivel":  4
                   },
                   {
                       "titulo":  "Vida em Vida",
@@ -8742,30 +6021,12 @@
                       "quantidade_disponivel":  2
                   },
                   {
-                      "titulo":  "Vida no Alem",
-                      "autores":  "Francisco Cândido Xavier / Caio Ramacciotti / Espíritos Diversos",
-                      "editora":  "GEEM",
-                      "preco_por":  "15.50",
-                      "codigos":  [
-                                      "001973",
-                                      "001974"
-                                  ],
-                      "generos":  [
-                                      "Mensagem Familiar"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
                       "titulo":  "Vinha de Luz",
                       "autores":  "Francisco Cândido Xavier / Emmanuel",
                       "editora":  "FEB",
                       "preco_por":  "54.50",
                       "codigos":  [
-                                      "001979",
-                                      "001981"
+                                      "001979"
                                   ],
                       "generos":  [
                                       "Estudo do Evangelho"
@@ -8773,7 +6034,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Vinha de Luz  - Bolso",
@@ -8800,23 +6061,6 @@
                       "codigos":  [
                                       "001982",
                                       "001983"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Vitória do Cristo (A)",
-                      "autores":  "Orlando Noronha Carneiro / Espíritos Diversos",
-                      "editora":  "CEAC",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "001987",
-                                      "001988"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -8861,90 +6105,6 @@
                                                    "MENSAGENS"
                                                ],
                       "quantidade_disponivel":  3
-                  },
-                  {
-                      "titulo":  "Vôo de Raxi (O)",
-                      "autores":  "Andrei Moreira",
-                      "editora":  "AME-MG",
-                      "preco_por":  "24.50",
-                      "codigos":  [
-                                      "002008",
-                                      "002009"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Ânimo!",
-                      "autores":  "Lourival Lopes",
-                      "editora":  "OTIMISMO",
-                      "preco_por":  "16.00",
-                      "codigos":  [
-                                      "000141",
-                                      "000142"
-                                  ],
-                      "generos":  [
-                                      "Mensagens"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "MENSAGENS"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "É Hora de ser Feliz",
-                      "autores":  "Agnaldo Paviani",
-                      "editora":  "EDITORA SINTONIA",
-                      "preco_por":  "28.00",
-                      "codigos":  [
-                                      "000613"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  1
-                  },
-                  {
-                      "titulo":  "É Melhor Ser Amigo!",
-                      "autores":  "Raul Teixeira / Levy / Angela Deise S. Guimarães",
-                      "editora":  "FRATER",
-                      "preco_por":  "21.00",
-                      "codigos":  [
-                                      "000615",
-                                      "000616"
-                                  ],
-                      "generos":  [
-                                      "Infantil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "É Só uma Mentirinha",
-                      "autores":  "Cristiane Lenzi Beira",
-                      "editora":  "FRATER",
-                      "preco_por":  "14.00",
-                      "codigos":  [
-                                      "000621",
-                                      "000622"
-                                  ],
-                      "generos":  [
-                                      "Infantojuvenil"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "INFANTO JUVENIL"
-                                               ],
-                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "É Tempo de Amar",
