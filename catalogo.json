@@ -1,6 +1,6 @@
 {
-    "atualizado_em":  "11/12/2026 às 19:16",
-    "total":  940,
+    "atualizado_em":  "12/12/2026 às 09:57",
+    "total":  939,
     "itens":  [
                   {
                       "titulo":  "1/3 da Vida",
@@ -1367,8 +1367,7 @@
                       "editora":  "OTIMISMO",
                       "preco_por":  "12.00",
                       "codigos":  [
-                                      "000176",
-                                      "000177"
+                                      "000176"
                                   ],
                       "generos":  [
                                       "Mensagens"
@@ -1376,7 +1375,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Arara do Otimismo - Mensagens de Esperanças - Reflexões",
@@ -1384,7 +1383,6 @@
                       "editora":  "OTIMISMO",
                       "preco_por":  "12.00",
                       "codigos":  [
-                                      "000180",
                                       "000181"
                                   ],
                       "generos":  [
@@ -1393,7 +1391,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Arara do Ânimo - Mensagens de Otimismo - Reflexões",
@@ -1401,7 +1399,6 @@
                       "editora":  "OTIMISMO",
                       "preco_por":  "12.00",
                       "codigos":  [
-                                      "000178",
                                       "000179"
                                   ],
                       "generos":  [
@@ -1410,7 +1407,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Arigó e o Espírito do Dr. Fritz",
@@ -1877,7 +1874,6 @@
                       "editora":  "FEB",
                       "preco_por":  "56.00",
                       "codigos":  [
-                                      "000239",
                                       "000240",
                                       "000241"
                                   ],
@@ -1887,7 +1883,7 @@
                       "generos_feira_clarim":  [
                                                    "EMMANUEL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Avisos Espíritas Para a Juventude",
@@ -2203,9 +2199,7 @@
                       "editora":  "FEB",
                       "preco_por":  "49.50",
                       "codigos":  [
-                                      "000276",
-                                      "000277",
-                                      "000278"
+                                      "000277"
                                   ],
                       "generos":  [
                                       "Histórico Doutrinário"
@@ -2213,7 +2207,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Brilhantes no Caminho",
@@ -2445,7 +2439,6 @@
                       "preco_por":  "28.00",
                       "codigos":  [
                                       "000306",
-                                      "000307",
                                       "000308"
                                   ],
                       "generos":  [
@@ -2454,7 +2447,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Caminhos Cruzados",
@@ -2971,7 +2964,6 @@
                       "preco_por":  "56.00",
                       "codigos":  [
                                       "000388",
-                                      "000389",
                                       "000390"
                                   ],
                       "generos":  [
@@ -2980,7 +2972,7 @@
                       "generos_feira_clarim":  [
                                                    "EMMANUEL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Cirurgia Moral",
@@ -3090,7 +3082,6 @@
                       "editora":  "CARAVANA DE LUZ EDITORA",
                       "preco_por":  "38.50",
                       "codigos":  [
-                                      "000403",
                                       "000404"
                                   ],
                       "generos":  [
@@ -3099,7 +3090,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Como Implementar Projetos Iluminativos",
@@ -4724,7 +4715,6 @@
                       "editora":  "ARTE \u0026 OPÇÃO",
                       "preco_por":  "28.00",
                       "codigos":  [
-                                      "000598",
                                       "000599"
                                   ],
                       "generos":  [
@@ -4733,7 +4723,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Doutrina e Aplicação",
@@ -5049,23 +5039,6 @@
                                   ],
                       "generos":  [
                                       "Autoconhecimento"
-                                  ],
-                      "generos_feira_clarim":  [
-                                                   "AUTOAJUDA"
-                                               ],
-                      "quantidade_disponivel":  2
-                  },
-                  {
-                      "titulo":  "Empatia",
-                      "autores":  "Jaime Ribeiro",
-                      "editora":  "INTELITERA",
-                      "preco_por":  "42.00",
-                      "codigos":  [
-                                      "000642",
-                                      "000643"
-                                  ],
-                      "generos":  [
-                                      "Autoajuda"
                                   ],
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
@@ -5689,7 +5662,6 @@
                       "editora":  "SER PRODUÇÕES",
                       "preco_por":  "49.00",
                       "codigos":  [
-                                      "000721",
                                       "000722"
                                   ],
                       "generos":  [
@@ -5698,7 +5670,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Estudando a Desobsessão",
@@ -5740,7 +5712,6 @@
                       "editora":  "VIDA E CONSCIENCIA",
                       "preco_por":  "31.50",
                       "codigos":  [
-                                      "000725",
                                       "000726",
                                       "000727"
                                   ],
@@ -5750,7 +5721,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Eu Escolho ser Feliz",
@@ -5980,7 +5951,6 @@
                       "editora":  "EDLECX",
                       "preco_por":  "70.00",
                       "codigos":  [
-                                      "000757",
                                       "000758"
                                   ],
                       "generos":  [
@@ -5989,7 +5959,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Evangelho dos Humildes (O)",
@@ -6031,7 +6001,6 @@
                       "editora":  "IDE",
                       "preco_por":  "3.00",
                       "codigos":  [
-                                      "000763",
                                       "000764",
                                       "000765"
                                   ],
@@ -6041,7 +6010,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Evangelização Mudando Vidas (A)",
@@ -7277,7 +7246,6 @@
                       "preco_por":  "56.00",
                       "codigos":  [
                                       "000899",
-                                      "000900",
                                       "000901"
                                   ],
                       "generos":  [
@@ -7286,7 +7254,7 @@
                       "generos_feira_clarim":  [
                                                    "EMMANUEL"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Há Flores Sobre as Pedras",
@@ -8221,8 +8189,7 @@
                       "preco_por":  "53.50",
                       "codigos":  [
                                       "001060",
-                                      "001061",
-                                      "001062"
+                                      "001061"
                                   ],
                       "generos":  [
                                       "Religião"
@@ -8230,7 +8197,7 @@
                       "generos_feira_clarim":  [
                                                    "ANDRÉ LUIZ"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Libertação Pelo Amor",
@@ -8376,8 +8343,7 @@
                       "editora":  "AUTA DE SOUZA",
                       "preco_por":  "17.50",
                       "codigos":  [
-                                      "001090",
-                                      "001091"
+                                      "001090"
                                   ],
                       "generos":  [
                                       "Reforma Íntima"
@@ -8385,7 +8351,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Livro Essencial do Espiritismo (O)",
@@ -8955,7 +8921,6 @@
                       "editora":  "LUZ NO LAR",
                       "preco_por":  "29.50",
                       "codigos":  [
-                                      "001149",
                                       "001150"
                                   ],
                       "generos":  [
@@ -8964,7 +8929,7 @@
                       "generos_feira_clarim":  [
                                                    "FILOSÓFICOS E RELIGIÃO"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Martinha Quer Saber, e Você ?",
@@ -9040,8 +9005,7 @@
                       "editora":  "FEB",
                       "preco_por":  "53.50",
                       "codigos":  [
-                                      "001167",
-                                      "001168"
+                                      "001167"
                                   ],
                       "generos":  [
                                       "Científico"
@@ -9049,7 +9013,7 @@
                       "generos_feira_clarim":  [
                                                    "ANDRÉ LUIZ"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Mecanismos da Mediunidade - Vol. 11",
@@ -9313,8 +9277,7 @@
                       "editora":  "FEB",
                       "preco_por":  "33.50",
                       "codigos":  [
-                                      "001200",
-                                      "001201"
+                                      "001200"
                                   ],
                       "generos":  [
                                       "Infantojuvenil"
@@ -9322,7 +9285,7 @@
                       "generos_feira_clarim":  [
                                                    "INFANTO JUVENIL"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Mensageiros (Os)",
@@ -9500,8 +9463,7 @@
                       "editora":  "FRATER",
                       "preco_por":  "31.50",
                       "codigos":  [
-                                      "001225",
-                                      "001226"
+                                      "001225"
                                   ],
                       "generos":  [
                                       "Relacionamentos"
@@ -9509,7 +9471,7 @@
                       "generos_feira_clarim":  [
                                                    "AUTOAJUDA"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Minha Vida do Outro Lado da Vida",
@@ -10300,8 +10262,7 @@
                       "editora":  "FEB",
                       "preco_por":  "56.00",
                       "codigos":  [
-                                      "001331",
-                                      "001332"
+                                      "001331"
                                   ],
                       "generos":  [
                                       "Vida no Além"
@@ -10309,7 +10270,7 @@
                       "generos_feira_clarim":  [
                                                    "ANDRÉ LUIZ"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Nosso Lar Para Crianças",
@@ -10657,7 +10618,6 @@
                       "editora":  "LEAL",
                       "preco_por":  "41.50",
                       "codigos":  [
-                                      "001373",
                                       "001374"
                                   ],
                       "generos":  [
@@ -10666,7 +10626,7 @@
                       "generos_feira_clarim":  [
                                                    "MENSAGENS"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Otimismo com Jesus",
@@ -12137,8 +12097,7 @@
                       "preco_por":  "54.50",
                       "codigos":  [
                                       "001417",
-                                      "001418",
-                                      "001419"
+                                      "001418"
                                   ],
                       "generos":  [
                                       "Espiritismo"
@@ -12146,7 +12105,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Pão Nosso  - Bolso",
@@ -13433,7 +13392,6 @@
                       "editora":  "VIDA E CONSCIENCIA",
                       "preco_por":  "37.00",
                       "codigos":  [
-                                      "001713",
                                       "001714"
                                   ],
                       "generos":  [
@@ -13442,7 +13400,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  2
+                      "quantidade_disponivel":  1
                   },
                   {
                       "titulo":  "Semeador em Tempos Novos",
@@ -13669,8 +13627,7 @@
                       "preco_por":  "43.50",
                       "codigos":  [
                                       "001742",
-                                      "001743",
-                                      "001744"
+                                      "001743"
                                   ],
                       "generos":  [
                                       "Romance"
@@ -13678,7 +13635,7 @@
                       "generos_feira_clarim":  [
                                                    "ROMANCE"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Ser Feliz é Uma Arte",
@@ -15572,7 +15529,6 @@
                       "preco_por":  "54.50",
                       "codigos":  [
                                       "001979",
-                                      "001980",
                                       "001981"
                                   ],
                       "generos":  [
@@ -15581,7 +15537,7 @@
                       "generos_feira_clarim":  [
                                                    "DOUTRINÁRIOS E ESTUDOS ESPÍRITAS"
                                                ],
-                      "quantidade_disponivel":  3
+                      "quantidade_disponivel":  2
                   },
                   {
                       "titulo":  "Vinha de Luz  - Bolso",
